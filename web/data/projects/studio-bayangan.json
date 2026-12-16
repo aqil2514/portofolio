@@ -1,0 +1,96 @@
+{
+  "categories": [
+    "Frontend",
+    "Product Engineering"
+  ],
+  "features": [
+    {
+      "_key": "a7c2e9f4b1d3",
+      "_type": "feature",
+      "en": "Six original browser games — Ninja Bayangan (turn-based RPG), Tangkap Barang (arcade), Congklak (traditional board game), Warung Tycoon (simulation), Domino Block, and Bayang Nusa (story-driven ninja RPG).",
+      "id": "Enam game browser orisinal - Ninja Bayangan (RPG bergiliran), Tangkap Barang (arcade), Congklak (permainan papan tradisional), Warung Tycoon (simulasi), Domino Block, dan Bayang Nusa (RPG ninja bercerita)."
+    },
+    {
+      "_key": "b3d8f1a6c5e2",
+      "_type": "feature",
+      "en": "Two game delivery modes — self-contained HTML/CSS/JS games loaded in an iframe, or React component games that are lazy-loaded so their code only downloads on their own page.",
+      "id": "Dua cara memuat game - game HTML/CSS/JS mandiri lewat iframe, atau game berupa komponen React yang dimuat belakangan sehingga kodenya baru diunduh di halaman game itu sendiri."
+    },
+    {
+      "_key": "c9e4a2b7d6f1",
+      "_type": "feature",
+      "en": "Bayang Nusa RPG — 3 acts, 15 missions, 3 bosses, equipment and talents, with game rules separated from the UI and covered by tests, plus save export and import.",
+      "id": "RPG Bayang Nusa - 3 babak, 15 misi, 3 bos, perlengkapan dan bakat, dengan aturan permainan yang dipisah dari tampilan dan diuji, serta ekspor dan impor save."
+    },
+    {
+      "_key": "d5f0b8c3e7a4",
+      "_type": "feature",
+      "en": "Self-made game assets — character sprites rendered with Blender scripts, and music and sound effects synthesized with the Web Audio API.",
+      "id": "Aset game buatan sendiri - sprite karakter dirender dengan skrip Blender, serta musik dan efek suara disintesis lewat Web Audio API."
+    },
+    {
+      "_key": "e1a6c4d9f8b5",
+      "_type": "feature",
+      "en": "Data-driven catalog — adding one entry generates the game page, the game list, and the sitemap.",
+      "id": "Katalog berbasis data - cukup menambah satu entri, halaman game, daftar game, dan sitemap terbentuk otomatis."
+    },
+    {
+      "_key": "f2b7d5e0a9c6",
+      "_type": "feature",
+      "en": "Mobile-friendly play — tap-to-play layer on touch screens so the page can still be scrolled, plus a fullscreen mode with an iOS Safari fallback.",
+      "id": "Nyaman dimainkan di ponsel - lapisan ketuk untuk main di layar sentuh agar halaman tetap bisa digulir, serta mode layar penuh dengan cadangan untuk iOS Safari."
+    },
+    {
+      "_key": "a4c1e7b2f9d8",
+      "_type": "feature",
+      "en": "Service page for game and app development with a WhatsApp and email contact flow.",
+      "id": "Halaman jasa pembuatan game dan aplikasi dengan alur kontak lewat WhatsApp dan email."
+    }
+  ],
+  "fullDesc": [
+    {
+      "_key": "en",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Studio Bayangan is a showcase site for original browser games, combined with a service page for game and app development. Visitors can play six games directly in the browser with nothing to install, then get in touch to order a promotional game, a custom mini-game, or an application.\n\nThe site is built with Next.js (App Router), TypeScript, and Tailwind CSS. All content is static with no database, and game progress stays in the player's browser. Most games are plain HTML/CSS/JS loaded through an iframe, so each one stays independent; larger games can be written as React components that are loaded only on their own page.\n\nThe largest game is Bayang Nusa, a turn-based ninja RPG set in the Indonesian archipelago with 3 acts, 15 missions, and 3 bosses. Its rules engine is separated from the UI and tested, its character sprites are rendered with Blender, and its music and effects are synthesized in the browser."
+    },
+    {
+      "_key": "id",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Studio Bayangan adalah situs etalase game browser orisinal sekaligus halaman jasa pembuatan game dan aplikasi. Pengunjung bisa langsung memainkan enam game di browser tanpa memasang apa pun, lalu menghubungi untuk memesan game promosi, mini-game custom, atau aplikasi.\n\nSitus ini dibangun dengan Next.js (App Router), TypeScript, dan Tailwind CSS. Semua konten statis tanpa database, dan kemajuan permainan tersimpan di browser pemain. Sebagian besar game memakai HTML/CSS/JS murni yang dimuat lewat iframe sehingga masing-masing berdiri sendiri; game yang lebih besar bisa ditulis sebagai komponen React yang hanya dimuat di halamannya.\n\nGame terbesarnya adalah Bayang Nusa, RPG ninja Nusantara bergiliran dengan 3 babak, 15 misi, dan 3 bos. Mesin aturannya dipisah dari tampilan dan diuji, sprite karakternya dirender dengan Blender, dan musik serta efeknya disintesis di browser."
+    }
+  ],
+  "id": "8c1f4a7e-3b92-4d6a-9e51-2f7b0c4d8a13",
+  "image": {
+    "imageAlt": "Studio Bayangan Image",
+    "imageSrc": "/images/projects/studio-game.png",
+    "label": "Studio Bayangan"
+  },
+  "liveUrl": "https://studio-game-green.vercel.app",
+  "shortDesc": [
+    {
+      "_key": "en",
+      "_type": "internationalizedArrayTextValue",
+      "value": "An independent game studio site (Next.js + TypeScript + Tailwind CSS) with six original games playable in the browser, including a turn-based ninja RPG, plus a service page for game and app development."
+    },
+    {
+      "_key": "id",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Situs studio game independen (Next.js + TypeScript + Tailwind CSS) berisi enam game orisinal yang bisa dimainkan di browser, termasuk RPG ninja bergiliran, serta halaman jasa pembuatan game dan aplikasi."
+    }
+  ],
+  "sourceCode": null,
+  "status": "live",
+  "subDemos": [],
+  "techStack": [
+    "Next.js",
+    "React.Js",
+    "TypeScript",
+    "Tailwind CSS",
+    "JavaScript",
+    "HTML Canvas",
+    "Web Audio API",
+    "Blender",
+    "Vercel"
+  ],
+  "title": "Studio Bayangan"
+}

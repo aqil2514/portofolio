@@ -10,6 +10,7 @@ import cromachainPresale from "../../data/projects/cromachain-presale.json";
 import retailku from "../../data/projects/retailku.json";
 import financialApp from "../../data/projects/financial-app.json";
 import ajakkita from "../../data/projects/ajakkita.json";
+import studioBayangan from "../../data/projects/studio-bayangan.json";
 
 const projectsData = [
   kompasianaScrapper,
@@ -23,6 +24,7 @@ const projectsData = [
   retailku,
   financialApp,
   ajakkita,
+  studioBayangan,
 ];
 
 export function getProjectsData(): ProjectCard[] {
