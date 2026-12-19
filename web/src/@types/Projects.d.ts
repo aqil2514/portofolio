@@ -30,6 +30,13 @@ export interface SubDemoTypes {
   videoUrl: string;
 }
 
+/** Screenshot tambahan untuk galeri di halaman detail. File diletakkan di /public/images/projects/... */
+export interface ProjectScreenshot {
+  src: string;
+  alt?: string;
+  caption?: InternationalizedArray[];
+}
+
 export interface ProjectFeatures {
   en: string;
   id: string;
@@ -41,6 +48,9 @@ export interface ProjectFeatures {
 export interface ProjectCard {
   /** Unique ID */
   id: string;
+
+  /** URL slug for /projects/[slug] */
+  slug: string;
 
   /** Project title in multiple languages */
   title: string;
@@ -56,6 +66,9 @@ export interface ProjectCard {
 
   /** Demo links */
   subDemos?: SubDemoTypes[];
+
+  /** Galeri screenshot opsional; bagian galeri tidak tampil kalau kosong */
+  screenshots?: ProjectScreenshot[];
 
   /** Demo video (optional) */
   mainDemo?: string;
