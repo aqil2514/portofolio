@@ -207,7 +207,12 @@ export default async function ProjectDetailPage({ params }: PageProps) {
         </div>
 
         {facts.length > 0 && (
-          <div className="mt-4 grid grid-cols-3 gap-2 lg:hidden">
+          <div
+            className={cn(
+              "mt-4 grid gap-2 lg:hidden",
+              facts.length === 3 ? "grid-cols-3" : facts.length === 2 ? "grid-cols-2" : "grid-cols-1"
+            )}
+          >
             {facts.map((f) => (
               <div
                 key={f.label}
