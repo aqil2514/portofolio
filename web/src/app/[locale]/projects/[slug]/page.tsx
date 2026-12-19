@@ -3,7 +3,7 @@ import Image from "next/image";
 import Script from "next/script";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
-import { ArrowLeft, ArrowRight, Code2, ExternalLink } from "lucide-react";
+import { ArrowLeft, ArrowRight, Code2, Download, ExternalLink } from "lucide-react";
 import { Locale } from "@/@types/types";
 import { SITE_URL } from "@/constant/seo";
 import { fontCinzel } from "@/constant/fonts";
@@ -16,6 +16,7 @@ import {
   getProjectsData,
 } from "@/data/getProjects";
 import { getInternationalizationValue } from "@/utils/getInternationalizationValue";
+import { isDownloadUrl } from "@/utils/isDownloadUrl";
 import { StatusBadge } from "@/featured/Projects/catalog/StatusBadge";
 import { CatalogCard } from "@/featured/Projects/catalog/CatalogCard";
 import { FeatureList } from "@/featured/ProjectDetail/FeatureList";
@@ -144,7 +145,15 @@ export default async function ProjectDetailPage({ params }: PageProps) {
           rel="noopener noreferrer"
           className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-white px-4 py-3 text-sm font-medium text-[#183852] transition hover:bg-white/90 sm:flex-none"
         >
-          <ExternalLink className="size-4" /> {t("visit")}
+          {isDownloadUrl(project.liveUrl) ? (
+            <>
+              <Download className="size-4" /> {t("download")}
+            </>
+          ) : (
+            <>
+              <ExternalLink className="size-4" /> {t("visit")}
+            </>
+          )}
         </a>
       )}
       {project.sourceCode && (

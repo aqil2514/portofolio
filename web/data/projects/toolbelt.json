@@ -67,7 +67,7 @@
     "imageSrc": "/images/projects/toolbelt.png",
     "label": "Toolbelt"
   },
-  "liveUrl": null,
+  "liveUrl": "https://github.com/aqil2514/toolbelt/releases/latest",
   "shortDesc": [
     {
       "_key": "en",
@@ -81,7 +81,7 @@
     }
   ],
   "sourceCode": "https://github.com/aqil2514/toolbelt",
-  "status": "on-progress",
+  "status": "live",
   "subDemos": [],
   "techStack": [
     "Tauri",

@@ -1,12 +1,29 @@
 {
   "HomePage": {
     "greetings": "Hello I am!",
-    "about-me": "About Me",
-    "contact-me": "Contact Me",
-    "skillsTools": "Skills & Tools =>",
-    "featuredProjects": "Featured Projects",
-    "viewAllProjects": "View All Projects",
-    "wantToWorkTogether": "Want To Work Together?"
+    "wantToWorkTogether": "Want To Work Together?",
+    "role": "Full Stack Developer",
+    "viewProjects": "View projects",
+    "contactMe": "Contact me",
+    "dailyTech": "Daily tools",
+    "mainProject": "Main project",
+    "spotlightCaption": "Desktop and Android cashier app (Tauri)",
+    "viewDetail": "View details",
+    "otherProjects": "Other projects",
+    "moreCount": "{count} more to explore",
+    "openCatalog": "Open project catalog",
+    "allCount": "All {count}",
+    "alsoBuilt": "Also:",
+    "andMore": "and more",
+    "principlesEyebrow": "How I build",
+    "principlesTitle": "Principles I stick to",
+    "mcpEyebrow": "For AI tools",
+    "mcpTitle": "Public MCP server",
+    "mcpDesc": "Claude, Cursor, or other AI tools can read my projects, experience, and skills directly.",
+    "copyConfig": "Copy config",
+    "contactEyebrow": "Contact",
+    "contactDesc": "Tell me what you need, from web apps and desktop apps to automation.",
+    "sendMessage": "Send a message"
   },
   "AboutPage": {
     "productPhilosophy": "Product Philosophy",
@@ -108,6 +125,7 @@
     "jumpTech": "Tech",
     "close": "Close",
     "screenshots": "Screenshots",
-    "jumpGallery": "Screenshots"
+    "jumpGallery": "Screenshots",
+    "download": "Download app"
   }
 }
