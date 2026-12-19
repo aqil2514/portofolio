@@ -1,23 +1,25 @@
-import { MainContainer } from "../layouts/containers/MainContainer";
 import { ParticleContainer } from "../layouts/containers/ParticlesContainer";
-import { HomeGreetings } from "@/featured/Home/Greetings";
-import { CTAButton } from "@/featured/Home/CTAButton";
-import { SkillsSection } from "@/featured/Home/SkillsSection";
-import { FeaturedProjects } from "@/featured/Home/FeaturedProjects/FeaturedProjects";
-import { ShortAbout } from "@/featured/Home/ShortAbout";
-import { McpServer } from "@/featured/AboutMe/McpServer";
+import { HomeHero } from "@/featured/Home/sorotan/HomeHero";
+import { RetailkuSpotlight } from "@/featured/Home/sorotan/RetailkuSpotlight";
+import { OtherProjects } from "@/featured/Home/sorotan/OtherProjects";
+import { Principles } from "@/featured/Home/sorotan/Principles";
+import { McpAndContact } from "@/featured/Home/sorotan/McpAndContact";
 
+/**
+ * Home model "Sorotan": nama di tengah, lalu Retailku disorot besar,
+ * proyek lain (kartu yang sama dengan katalog), prinsip, MCP dan kontak.
+ */
 export default function HomeTemplate() {
   return (
-    <MainContainer className="relative flex justify-center items-center flex-col space-y-6">
+    <div className="relative overflow-x-clip text-white">
       <ParticleContainer />
-
-      <HomeGreetings />
-      <CTAButton />
-      <SkillsSection />
-      <FeaturedProjects />
-      <McpServer />
-      <ShortAbout />
-    </MainContainer>
+      <HomeHero />
+      <div className="relative z-10 mx-auto w-full max-w-[1200px] px-4 pb-24 sm:px-6 lg:px-10">
+        <RetailkuSpotlight />
+        <OtherProjects />
+        <Principles />
+        <McpAndContact />
+      </div>
+    </div>
   );
 }
