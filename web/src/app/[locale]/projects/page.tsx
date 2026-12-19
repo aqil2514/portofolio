@@ -1,9 +1,5 @@
 import ProjectsTemplate from "@/components/templates/ProjectsTemplate";
-import {
-  getProjectCategories,
-  getProjectsData,
-  getProjectTechStack,
-} from "@/data/getProjects";
+import { FEATURED_ORDER, getProjectsData } from "@/data/getProjects";
 import { getLocale } from "next-intl/server";
 import { Metadata } from "next";
 import { Locale } from "@/@types/types";
@@ -40,8 +36,6 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function ProjectsPage() {
   const [locale] = await Promise.all([getLocale()]);
   const projects = getProjectsData();
-  const projectCategories = getProjectCategories();
-  const projectTechStacks = getProjectTechStack();
 
   return (
     <>
@@ -59,11 +53,7 @@ export default async function ProjectsPage() {
         }}
       />
 
-      <ProjectsTemplate
-        projectCategories={projectCategories}
-        projects={projects}
-        projectTechStacks={projectTechStacks}
-      />
+      <ProjectsTemplate projects={projects} featuredOrder={FEATURED_ORDER} />
     </>
   );
 }

@@ -13,24 +13,57 @@ import ajakkita from "../../data/projects/ajakkita.json";
 import studioBayangan from "../../data/projects/studio-bayangan.json";
 import toolbelt from "../../data/projects/toolbelt.json";
 
-const projectsData = [
-  kompasianaScrapper,
-  miniQuiz,
-  developerPortfolioPlatform,
-  flowtooly,
-  n8nAutomation,
-  internalOperatingSystem,
-  studinesia,
-  cromachainPresale,
-  retailku,
-  financialApp,
-  ajakkita,
-  studioBayangan,
-  toolbelt,
+// Urutan sesuai waktu dibuat (paling lama di atas). Slug dipakai untuk URL /projects/[slug].
+const projectEntries = [
+  { slug: "kompasiana-scrapper", data: kompasianaScrapper },
+  { slug: "mini-quiz", data: miniQuiz },
+  { slug: "developer-portfolio-platform", data: developerPortfolioPlatform },
+  { slug: "flowtooly", data: flowtooly },
+  { slug: "n8n-automation", data: n8nAutomation },
+  { slug: "internal-operating-system", data: internalOperatingSystem },
+  { slug: "studinesia", data: studinesia },
+  { slug: "cromachain-presale", data: cromachainPresale },
+  { slug: "retailku", data: retailku },
+  { slug: "financial-app", data: financialApp },
+  { slug: "ajakkita", data: ajakkita },
+  { slug: "studio-bayangan", data: studioBayangan },
+  { slug: "toolbelt", data: toolbelt },
+];
+
+const projectsData = projectEntries.map((e) => e.data);
+
+/**
+ * Urutan tampil "Unggulan" di halaman Projects: proyek live paling kuat dulu,
+ * lalu yang sedang dikerjakan, lalu arsip.
+ */
+export const FEATURED_ORDER = [
+  "retailku",
+  "financial-app",
+  "ajakkita",
+  "studio-bayangan",
+  "developer-portfolio-platform",
+  "mini-quiz",
+  "toolbelt",
+  "cromachain-presale",
+  "internal-operating-system",
+  "n8n-automation",
+  "studinesia",
+  "flowtooly",
+  "kompasiana-scrapper",
 ];
 
 export function getProjectsData(): ProjectCard[] {
-  return projectsData as unknown as ProjectCard[];
+  return projectEntries.map(
+    (e) => ({ ...e.data, slug: e.slug }) as unknown as ProjectCard
+  );
+}
+
+export function getProjectBySlug(slug: string): ProjectCard | undefined {
+  return getProjectsData().find((p) => p.slug === slug);
+}
+
+export function getProjectSlugs(): string[] {
+  return projectEntries.map((e) => e.slug);
 }
 
 export function getProjectCategories(): ProjectCategory[] {

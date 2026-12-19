@@ -93,10 +93,10 @@ export default async function LocaleLayout({
       </head>
       <body
         style={{ background: VARIABLE_COLOR.BLUE_PRIMARY }}
-        className={`${geistSans.variable} ${geistMono.variable} antialiased overflow-x-hidden`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased overflow-x-clip`}
       >
         <NextIntlClientProvider locale={locale} messages={messages} >
-            <main className="overflow-x-hidden">
+            <main className="overflow-x-clip">
               <FloatingNavButton />
               <ChatFAB />
               {children}
