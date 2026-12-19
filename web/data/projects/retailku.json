@@ -108,6 +108,12 @@
       "_type": "feature",
       "en": "Built-in MCP server - connect store data to AI clients (Claude, Cursor, etc.) and query sales, cashflow, financial reports, and AR/AP via natural language.",
       "id": "MCP server built-in - hubungkan data toko ke AI client (Claude, Cursor, dll.) dan query data penjualan, cashflow, laporan keuangan, dan piutang/utang lewat bahasa alami."
+    },
+    {
+      "_key": "e7f1a2b3c4d6",
+      "_type": "feature",
+      "en": "Desktop and Android cashier app (Tauri 2 + React + Rust) on the same API, with a receipt-style design, quick-print buttons, payment, cash opname, cash & funds, goods receiving, and stock correction.",
+      "id": "Aplikasi kasir desktop dan Android (Tauri 2 + React + Rust) di atas API yang sama, dengan desain gaya nota, tombol cepat jasa cetak, pembayaran, cash opname, kas & dana, penerimaan barang, dan koreksi stok."
     }
   ],
   "fullDesc": [
@@ -129,6 +135,152 @@
     "label": "Retailku"
   },
   "liveUrl": "https://www.retailku.com/",
+  "screenshots": [
+    {
+      "src": "/images/projects/retailku/pos-desktop-kasir.png",
+      "alt": "Retailku POS desktop - cashier screen",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Desktop cashier (Tauri app): quick-print buttons, best-selling items grid, and a live receipt."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Kasir desktop (aplikasi Tauri): tombol cepat jasa cetak, grid barang paling laku, dan nota yang langsung terisi."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/pos-desktop-bayar.png",
+      "alt": "Retailku POS desktop - payment dialog",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Payment dialog: cash, bank transfer, QRIS, or credit, with tap-to-add banknotes and change breakdown."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Dialog pembayaran: kas tunai, transfer bank, QRIS, atau piutang, dengan ketuk uang kertas dan rincian kembalian."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/pos-desktop-cash-opname.png",
+      "alt": "Retailku POS desktop - cash opname",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Cash opname: count by denomination, set aside third-party money, and see the difference against the system."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Cash opname: hitung per pecahan, pisahkan dana pihak ketiga, dan lihat selisih dengan saldo sistem."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/pos-desktop-kas-dana.png",
+      "alt": "Retailku POS desktop - cash and funds",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Cash & funds: account balances, internal transfers, and a daily recurring investment tracker."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Kas & dana: saldo tiap akun, transfer antar akun, dan pelacak investasi rutin harian."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/pos-desktop-penerimaan.png",
+      "alt": "Retailku POS desktop - goods receiving",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Goods receiving from a purchase order, with unit conversion and partial receipts."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Penerimaan barang dari purchase order, dengan konversi satuan dan penerimaan sebagian."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/pos-desktop-produk.png",
+      "alt": "Retailku POS desktop - products and stock correction",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Products: stock status filters and a stock correction panel with reasons and stock history."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Produk: filter status stok dan panel koreksi stok dengan alasan serta riwayat stok."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/pos-hp-kasir-nota-bayar.png",
+      "alt": "Retailku POS Android - cashier, receipt, payment",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Android version: cashier list, receipt sheet, and payment."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Versi Android: daftar kasir, nota, dan pembayaran."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/pos-hp-kas-dana.png",
+      "alt": "Retailku POS Android - cash and funds",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Android version: cash opname, fund transfer, and recurring investment."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Versi Android: cash opname, transfer dana, dan investasi rutin."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/pos-hp-barang.png",
+      "alt": "Retailku POS Android - receiving and products",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Android version: goods receiving, product stock, and stock correction."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Versi Android: penerimaan barang, stok produk, dan koreksi stok."
+        }
+      ]
+    }
+  ],
   "shortDesc": [
     {
       "_key": "en",
@@ -229,7 +381,9 @@
     "Socket.IO",
     "Cloudflare R2",
     "Passport.js",
-    "Model Context Protocol"
+    "Model Context Protocol",
+    "Tauri",
+    "Rust"
   ],
   "title": "Retailku"
 }
