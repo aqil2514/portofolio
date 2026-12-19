@@ -1,0 +1,100 @@
+{
+  "categories": [
+    "Frontend",
+    "Backend",
+    "AI Integration",
+    "Product Engineering"
+  ],
+  "features": [
+    {
+      "_key": "2f1724f912f4",
+      "_type": "feature",
+      "en": "Image upscaler powered by Real-ESRGAN, with models for photos, illustrations, and anime, enlarging images up to 4x, with a progress bar and a cancel button.",
+      "id": "Upscaler gambar dengan Real-ESRGAN, dengan pilihan model untuk foto, ilustrasi, dan anime, memperbesar gambar sampai 4x, lengkap dengan progress bar dan tombol batal."
+    },
+    {
+      "_key": "47fff1a98db7",
+      "_type": "feature",
+      "en": "Background removal that runs locally through ONNX Runtime: MODNet for portraits, ISNet for general objects, ISNet-anime for anime characters, or a model-free mode for plain backgrounds based on colour; the result can be transparent or filled with a new colour.",
+      "id": "Hapus latar yang berjalan lokal lewat ONNX Runtime: MODNet untuk foto orang, ISNet untuk objek umum, ISNet-anime untuk karakter anime, atau mode tanpa model untuk latar polos berdasarkan warna; hasilnya bisa transparan atau diganti warna lain."
+    },
+    {
+      "_key": "a822fd43430d",
+      "_type": "feature",
+      "en": "ID photo maker: crop the photo, change the background colour, then lay out 2x3, 3x4, and 4x6 cm prints on 4R or A4 paper as a 300 DPI JPG ready to print at 100% scale.",
+      "id": "Pembuat pas foto: potong foto, ganti warna latar, lalu susun ukuran 2x3, 3x4, dan 4x6 cm di kertas 4R atau A4 sebagai JPG 300 DPI yang siap dicetak pada skala 100%."
+    },
+    {
+      "_key": "f6bc1e6bf7f2",
+      "_type": "feature",
+      "en": "Audio and video transcription with whisper.cpp (small model, running on the CPU), with results that can be copied or saved as .txt or .srt subtitles.",
+      "id": "Transkrip audio dan video dengan whisper.cpp (model small, berjalan di CPU), dengan hasil yang bisa disalin atau disimpan sebagai .txt atau subtitle .srt."
+    },
+    {
+      "_key": "28ee32d54a24",
+      "_type": "feature",
+      "en": "Models are not bundled in the installer: each one downloads on first use from a URL pinned to a fixed revision and is verified with SHA-256, keeping the installer small; the storage location can be changed in Settings.",
+      "id": "Model tidak ikut di installer: masing-masing diunduh saat pertama dibutuhkan dari URL yang dikunci ke revisi tertentu dan dicek dengan SHA-256, sehingga installer tetap kecil; lokasi penyimpanannya bisa diganti di halaman Pengaturan."
+    },
+    {
+      "_key": "a6d87f05c788",
+      "_type": "feature",
+      "en": "Native Rust layer (Tauri commands per tool) that runs Real-ESRGAN and whisper.cpp as bundled sidecar programs and handles image processing, while the React UI opens tools in tabs with a custom title bar.",
+      "id": "Lapisan Rust native (command Tauri per alat) yang menjalankan Real-ESRGAN dan whisper.cpp sebagai program sidecar yang dibundel dan mengolah gambar, sementara UI React membuka tiap alat di tab dengan title bar buatan sendiri."
+    },
+    {
+      "_key": "41ddca6c72f7",
+      "_type": "feature",
+      "en": "GitHub Actions on windows-latest: a CI workflow builds the frontend and runs the Rust tests on every push to main and pull request, and a release workflow turns a version tag into a draft release with the NSIS installer (Indonesian and English).",
+      "id": "GitHub Actions di windows-latest: workflow CI membangun frontend dan menjalankan test Rust di setiap push ke main dan pull request, dan workflow rilis mengubah tag versi menjadi draf rilis berisi installer NSIS (bahasa Indonesia dan Inggris)."
+    }
+  ],
+  "fullDesc": [
+    {
+      "_key": "en",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Toolbelt is a Windows desktop app that gathers everyday helper tools in one place: an image upscaler, background removal, an ID photo maker, and audio/video transcription. Everything runs on the user's own computer, so photos and recordings never have to be uploaded to an online service.\n\nThe app is built with Tauri 2, React 19, TypeScript, Vite, Tailwind CSS 4, and shadcn/ui. Each tool has its own folder for the UI and logic, plus its own Rust commands. Upscaling uses Real-ESRGAN, background removal uses MODNet and ISNet through ONNX Runtime, and transcription uses whisper.cpp; Real-ESRGAN and whisper.cpp ship with the installer as sidecar programs.\n\nTo keep the installer small, the AI models are not bundled. The app downloads each model the first time it is needed, from a URL pinned to a fixed revision, and checks it with SHA-256. Builds and tests run on GitHub Actions on Windows, and a version tag produces a draft release with the installer."
+    },
+    {
+      "_key": "id",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Toolbelt adalah aplikasi desktop Windows yang mengumpulkan alat bantu sehari-hari di satu tempat: upscaler gambar, hapus latar, pembuat pas foto, dan transkrip audio/video. Semuanya berjalan di komputer pengguna sendiri, jadi foto dan rekaman tidak perlu diunggah ke layanan online.\n\nAplikasi ini dibangun dengan Tauri 2, React 19, TypeScript, Vite, Tailwind CSS 4, dan shadcn/ui. Setiap alat punya folder sendiri untuk tampilan dan logikanya, serta command Rust sendiri. Upscale memakai Real-ESRGAN, hapus latar memakai MODNet dan ISNet lewat ONNX Runtime, dan transkrip memakai whisper.cpp; Real-ESRGAN dan whisper.cpp ikut di installer sebagai program sidecar.\n\nSupaya installer tetap kecil, model AI tidak dibundel. Aplikasi mengunduh setiap model saat pertama dibutuhkan, dari URL yang dikunci ke revisi tertentu, lalu mengeceknya dengan SHA-256. Build dan test berjalan di GitHub Actions di Windows, dan tag versi menghasilkan draf rilis berisi installer."
+    }
+  ],
+  "id": "c846b8a2-6950-4e54-8eef-56151dbb7876",
+  "image": {
+    "imageAlt": "Toolbelt Image",
+    "imageSrc": "/images/projects/toolbelt.png",
+    "label": "Toolbelt"
+  },
+  "liveUrl": null,
+  "shortDesc": [
+    {
+      "_key": "en",
+      "_type": "internationalizedArrayTextValue",
+      "value": "A Windows desktop app (Tauri + React + Rust) bundling offline AI tools: Real-ESRGAN image upscaling, background removal with MODNet and ISNet, a print-ready ID photo maker, and whisper.cpp transcription to .txt or .srt."
+    },
+    {
+      "_key": "id",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Aplikasi desktop Windows (Tauri + React + Rust) berisi alat AI yang berjalan offline: upscale gambar dengan Real-ESRGAN, hapus latar dengan MODNet dan ISNet, pembuat pas foto siap cetak, dan transkrip whisper.cpp ke .txt atau .srt."
+    }
+  ],
+  "sourceCode": "https://github.com/aqil2514/toolbelt",
+  "status": "on-progress",
+  "subDemos": [],
+  "techStack": [
+    "Tauri",
+    "Rust",
+    "React.Js",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS",
+    "ShadCN",
+    "ONNX Runtime",
+    "Real-ESRGAN",
+    "whisper.cpp",
+    "GitHub Actions"
+  ],
+  "title": "Toolbelt"
+}
