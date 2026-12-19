@@ -47,7 +47,9 @@ export async function OtherProjects() {
 
       <div className="grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
         {others.map((p) => (
-          <CatalogCard key={p.slug} project={p} view="grid" />
+          <div key={p.slug} className="grid rounded-2xl backdrop-blur-md">
+            <CatalogCard project={p} view="grid" />
+          </div>
         ))}
       </div>
 

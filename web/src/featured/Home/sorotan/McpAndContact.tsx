@@ -38,7 +38,7 @@ export function McpAndContact() {
 
   return (
     <section className="relative z-10 grid gap-3 pt-14 sm:pt-[72px] lg:grid-cols-2 lg:gap-5">
-      <div className="rounded-2xl border border-white/15 bg-black/[0.12] p-5 sm:p-7">
+      <div className="rounded-2xl border border-white/15 bg-black/[0.12] p-5 backdrop-blur-md sm:p-7">
         <p className={`${eyebrow} flex items-center gap-2`}>
           <Server className="size-3.5" /> {t("mcpEyebrow")}
         </p>
@@ -62,7 +62,7 @@ export function McpAndContact() {
         <p className="mt-2 text-xs text-white/50">{tMcp("note")}</p>
       </div>
 
-      <div className="rounded-2xl border border-white/15 bg-white/[0.07] p-5 sm:p-7">
+      <div className="rounded-2xl border border-white/15 bg-white/[0.07] p-5 backdrop-blur-md sm:p-7">
         <p className={eyebrow}>{t("contactEyebrow")}</p>
         <h2 className="mt-2 text-lg font-semibold sm:text-[19px]">{t("wantToWorkTogether")}</h2>
         <p className="mt-1.5 text-[13.5px] leading-relaxed text-white/72 sm:text-sm">

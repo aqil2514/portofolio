@@ -39,7 +39,7 @@ export async function RetailkuSpotlight() {
         {t("mainProject")}
       </p>
 
-      <div className="flex flex-col-reverse overflow-hidden rounded-3xl border border-white/20 bg-white/[0.06] text-white lg:flex-row">
+      <div className="flex flex-col-reverse overflow-hidden rounded-3xl border border-white/20 bg-white/[0.06] text-white backdrop-blur-md lg:flex-row">
         <div className="p-5 sm:p-8 lg:w-[440px] lg:shrink-0 lg:p-10">
           <StatusBadge status={project.status} />
           <h2

@@ -32,7 +32,7 @@ export async function Principles() {
         {items.map((p, i) => (
           <li
             key={p.title}
-            className="rounded-r-xl border-l-2 border-[#f4d58d]/60 bg-white/[0.04] px-4 py-3 sm:rounded-r-none sm:rounded-b-xl sm:border-t-2 sm:border-l-0 sm:px-[18px] sm:py-5"
+            className="rounded-r-xl border-l-2 border-[#f4d58d]/60 bg-white/[0.04] px-4 py-3 backdrop-blur-md sm:rounded-r-none sm:rounded-b-xl sm:border-t-2 sm:border-l-0 sm:px-[18px] sm:py-5"
           >
             <span className={cn(fontCinzel.className, "hidden text-[13px] text-[#f4d58d] sm:block")}>
               {String(i + 1).padStart(2, "0")}
