@@ -207,6 +207,38 @@
       ]
     },
     {
+      "src": "/images/projects/retailku/real-mcp-alat.png",
+      "alt": "Claude calling Retailku MCP tools on real store data",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "MCP server in use: Claude calls Retailku tools (revenue trend, sales per product, product and category lists) on real store data."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "MCP server dipakai: Claude memanggil alat Retailku (tren omzet, penjualan per produk, daftar produk dan kategori) atas data toko asli."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/real-mcp-artefak.png",
+      "alt": "Sales dashboard artifact built by Claude from Retailku data",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "The result: a December sales dashboard built by Claude from Retailku data, shown in percentages without rupiah amounts."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Hasilnya: dashboard penjualan Desember yang dibuat Claude dari data Retailku, ditampilkan dalam persen tanpa nominal rupiah."
+        }
+      ]
+    },
+    {
       "src": "/images/projects/retailku/pos-desktop-kasir.png",
       "alt": "Retailku POS desktop - cashier screen",
       "caption": [
