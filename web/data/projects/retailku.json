@@ -493,6 +493,22 @@
       ],
       "title": "MCP Server",
       "videoUrl": "https://res.cloudinary.com/dwcr3rpgi/video/upload/v1791799405/portofolio/Segmen_4_-_MCP_Servers_ee8aef.mp4"
+    },
+    {
+      "description": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "MCP server on real store data: asked for a December sales dashboard shown in percentages without rupiah amounts, Claude plans its steps, calls the Retailku tools (revenue trend, sales per product, product and category lists), checks the totals add up to 100%, and builds an artifact with the daily trend, top 10 products and category shares. A few seconds that showed raw tool output were cut from the recording."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "MCP server dengan data toko asli: diminta dashboard penjualan Desember dalam persen tanpa nominal rupiah, Claude menyusun langkah, memanggil alat Retailku (tren omzet, penjualan per produk, daftar produk dan kategori), memastikan total persennya 100%, lalu membuat artefak berisi tren harian, 10 produk terlaris, dan porsi tiap kategori. Beberapa detik yang menampilkan hasil mentah alat dipotong dari rekaman."
+        }
+      ],
+      "title": "MCP Dashboard Artifact",
+      "videoUrl": "/videos/retailku/mcp-artefak-dashboard.mp4"
     }
   ],
   "techStack": [
