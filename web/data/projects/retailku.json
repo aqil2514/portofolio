@@ -143,6 +143,102 @@
   "liveUrl": "https://www.retailku.com/",
   "screenshots": [
     {
+      "src": "/images/projects/retailku/real-kasir-android.png",
+      "alt": "Retailku cashier on an Android phone at Warung Aqil",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "In daily use at Warung Aqil: the Android cashier mid-transaction, with edited item prices and a saved draft."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Dipakai sehari-hari di Warung Aqil: kasir Android saat transaksi, dengan harga barang yang diubah dan draf yang tersimpan."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/real-kasir-windows.png",
+      "alt": "Retailku cashier desktop app installed on Windows",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "The cashier app installed on Windows at Warung Aqil, with real products and quick buttons for print services."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Aplikasi kasir terpasang di Windows Warung Aqil, berisi produk asli dan tombol cepat jasa cetak."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/real-web-dashboard.png",
+      "alt": "Retailku web dashboard of a real store",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Web dashboard of a real store: today's revenue, monthly profit, cash and a 14-day revenue trend. Business figures are blurred."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Dashboard web toko asli: omzet hari ini, laba bulan ini, total kas, dan tren omzet 14 hari. Angka bisnis disamarkan."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/real-web-laporan-penjualan.png",
+      "alt": "Retailku sales report of a real store",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Monthly sales report of a real store: net and gross revenue, gross margin and COGS. Business figures are blurred."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Laporan penjualan bulanan toko asli: omzet neto dan bruto, margin kotor, dan HPP. Angka bisnis disamarkan."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/real-mcp-alat.png",
+      "alt": "Claude calling Retailku MCP tools on real store data",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "MCP server in use: Claude calls Retailku tools (revenue trend, sales per product, product and category lists) on real store data."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "MCP server dipakai: Claude memanggil alat Retailku (tren omzet, penjualan per produk, daftar produk dan kategori) atas data toko asli."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/real-mcp-artefak.png",
+      "alt": "Sales dashboard artifact built by Claude from Retailku data",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "The result: a December sales dashboard built by Claude from Retailku data, shown in percentages without rupiah amounts."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Hasilnya: dashboard penjualan Desember yang dibuat Claude dari data Retailku, ditampilkan dalam persen tanpa nominal rupiah."
+        }
+      ]
+    },
+    {
       "src": "/images/projects/retailku/pos-desktop-kasir.png",
       "alt": "Retailku POS desktop - cashier screen",
       "caption": [
@@ -397,6 +493,22 @@
       ],
       "title": "MCP Server",
       "videoUrl": "https://res.cloudinary.com/dwcr3rpgi/video/upload/v1791799405/portofolio/Segmen_4_-_MCP_Servers_ee8aef.mp4"
+    },
+    {
+      "description": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "MCP server on real store data: asked for a December sales dashboard shown in percentages without rupiah amounts, Claude plans its steps, calls the Retailku tools (revenue trend, sales per product, product and category lists), checks the totals add up to 100%, and builds an artifact with the daily trend, top 10 products and category shares. A few seconds that showed raw tool output were cut from the recording."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "MCP server dengan data toko asli: diminta dashboard penjualan Desember dalam persen tanpa nominal rupiah, Claude menyusun langkah, memanggil alat Retailku (tren omzet, penjualan per produk, daftar produk dan kategori), memastikan total persennya 100%, lalu membuat artefak berisi tren harian, 10 produk terlaris, dan porsi tiap kategori. Beberapa detik yang menampilkan hasil mentah alat dipotong dari rekaman."
+        }
+      ],
+      "title": "MCP Dashboard Artifact",
+      "videoUrl": "/videos/retailku/mcp-artefak-dashboard.mp4"
     }
   ],
   "techStack": [
