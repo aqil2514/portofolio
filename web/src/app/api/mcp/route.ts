@@ -63,6 +63,7 @@ const handler = createMcpHandler((server) => {
           techStack: p.techStack,
           categories: p.categories,
           liveUrl: p.liveUrl || null,
+          websiteUrl: p.websiteUrl || null,
           sourceCode: p.sourceCode || null,
         }));
 
@@ -98,6 +99,7 @@ const handler = createMcpHandler((server) => {
         categories: project.categories,
         features: project.features?.map((f) => f.en),
         liveUrl: project.liveUrl || null,
+        websiteUrl: project.websiteUrl || null,
         sourceCode: project.sourceCode || null,
       });
     },
