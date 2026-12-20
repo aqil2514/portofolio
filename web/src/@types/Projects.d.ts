@@ -85,4 +85,7 @@ export interface ProjectCard {
 
   liveUrl: string | null;
   sourceCode: string | null;
+
+  /** Situs perkenalan (landing page) opsional, tampil sebagai tombol tambahan kalau ada */
+  websiteUrl?: string | null;
 }

@@ -58,10 +58,11 @@ function buildProjects() {
   return getProjectsData()
     .map((p) => {
       const live = p.liveUrl ? ` — Live: ${p.liveUrl}` : "";
+      const site = p.websiteUrl ? ` | Website: ${p.websiteUrl}` : "";
       const src = p.sourceCode ? ` | Source: ${p.sourceCode}` : "";
       const stack = p.techStack?.slice(0, 5).join(", ");
       const desc = en(p.shortDesc as unknown as { _key: string; value: string }[]);
-      return `- ${p.title} (${p.status})${live}${src}\n  Stack: ${stack}\n  Desc: ${desc}`;
+      return `- ${p.title} (${p.status})${live}${site}${src}\n  Stack: ${stack}\n  Desc: ${desc}`;
     })
     .join("\n");
 }

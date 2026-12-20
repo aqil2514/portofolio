@@ -156,6 +156,16 @@ export default async function ProjectDetailPage({ params }: PageProps) {
           )}
         </a>
       )}
+      {project.websiteUrl && project.websiteUrl !== project.liveUrl && (
+        <a
+          href={project.websiteUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex flex-1 items-center justify-center gap-2 rounded-xl border border-white/30 bg-white/5 px-4 py-3 text-sm font-medium text-white transition hover:bg-white/10 sm:flex-none"
+        >
+          <ExternalLink className="size-4" /> {t("visit")}
+        </a>
+      )}
       {project.sourceCode && (
         <a
           href={project.sourceCode}
@@ -168,7 +178,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
       )}
     </>
   );
-  const hasActions = Boolean(project.liveUrl || project.sourceCode);
+  const hasActions = Boolean(project.liveUrl || project.websiteUrl || project.sourceCode);
 
   return (
     <>
