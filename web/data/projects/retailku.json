@@ -143,6 +143,70 @@
   "liveUrl": "https://www.retailku.com/",
   "screenshots": [
     {
+      "src": "/images/projects/retailku/real-kasir-android.png",
+      "alt": "Retailku cashier on an Android phone at Warung Aqil",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "In daily use at Warung Aqil: the Android cashier mid-transaction, with edited item prices and a saved draft."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Dipakai sehari-hari di Warung Aqil: kasir Android saat transaksi, dengan harga barang yang diubah dan draf yang tersimpan."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/real-kasir-windows.png",
+      "alt": "Retailku cashier desktop app installed on Windows",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "The cashier app installed on Windows at Warung Aqil, with real products and quick buttons for print services."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Aplikasi kasir terpasang di Windows Warung Aqil, berisi produk asli dan tombol cepat jasa cetak."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/real-web-dashboard.png",
+      "alt": "Retailku web dashboard of a real store",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Web dashboard of a real store: today's revenue, monthly profit, cash and a 14-day revenue trend. Business figures are blurred."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Dashboard web toko asli: omzet hari ini, laba bulan ini, total kas, dan tren omzet 14 hari. Angka bisnis disamarkan."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/real-web-laporan-penjualan.png",
+      "alt": "Retailku sales report of a real store",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Monthly sales report of a real store: net and gross revenue, gross margin and COGS. Business figures are blurred."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Laporan penjualan bulanan toko asli: omzet neto dan bruto, margin kotor, dan HPP. Angka bisnis disamarkan."
+        }
+      ]
+    },
+    {
       "src": "/images/projects/retailku/pos-desktop-kasir.png",
       "alt": "Retailku POS desktop - cashier screen",
       "caption": [
