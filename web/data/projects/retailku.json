@@ -112,25 +112,31 @@
     {
       "_key": "e7f1a2b3c4d6",
       "_type": "feature",
-      "en": "Desktop and Android cashier app (Tauri 2 + React + Rust) on the same API, with a receipt-style design, quick-print buttons, payment, cash opname, cash & funds, goods receiving, and stock correction.",
-      "id": "Aplikasi kasir desktop dan Android (Tauri 2 + React + Rust) di atas API yang sama, dengan desain gaya nota, tombol cepat jasa cetak, pembayaran, cash opname, kas & dana, penerimaan barang, dan koreksi stok."
+      "en": "Desktop and Android cashier app (Tauri 2 + React + Rust) on the same API, with a receipt-style design, quick-print buttons, payment, cash opname, cash & funds, goods receiving, and stock correction. Public release is listed as coming soon on the landing page.",
+      "id": "Aplikasi kasir desktop dan Android (Tauri 2 + React + Rust) di atas API yang sama, dengan desain gaya nota, tombol cepat jasa cetak, pembayaran, cash opname, kas & dana, penerimaan barang, dan koreksi stok. Rilis untuk umum tertulis segera di landing page."
+    },
+    {
+      "_key": "f8a2b3c4d5e8",
+      "_type": "feature",
+      "en": "Landing page retailku.com in a \"Nota Warung\" style (receipt, price-tag pricing, four-step flow) with a blog and free calculators: margin & COGS simulator, production COGS simulator, and cash opname calculator.",
+      "id": "Landing page retailku.com bergaya \"Nota Warung\" (struk, harga model label gantung, alur empat langkah) dengan blog dan alat hitung gratis: simulator HPP & margin, simulator HPP produksi, dan kalkulator cash opname."
     }
   ],
   "fullDesc": [
     {
       "_key": "en",
       "_type": "internationalizedArrayTextValue",
-      "value": "A commercial SaaS product built as a multitenant retail management platform and mini ERP for small to mid-size retail businesses. Subscription-based, with each store running in an isolated tenant context. The system covers the full operational cycle - from product and supplier management, purchase orders, stock receiving, manufacturing, and sales with cashier shifts, all the way to automatic accounting journals, financial reports, cashflow tracking, and an operational dashboard. Additional modules include fixed assets, investment management, period closing, equity reporting, stock reports, multi-tab sales analytics, and a built-in MCP server for AI-powered data queries."
+      "value": "A commercial SaaS product built as a multitenant retail management platform and mini ERP for small to mid-size retail businesses. Subscription-based, with each store running in an isolated tenant context. The system covers the full operational cycle - from product and supplier management, purchase orders, stock receiving, manufacturing, and sales with cashier shifts, all the way to automatic accounting journals, financial reports, cashflow tracking, and an operational dashboard. Additional modules include fixed assets, investment management, period closing, equity reporting, stock reports, multi-tab sales analytics, and a built-in MCP server for AI-powered data queries. New stores get a 30-day free trial, then pay per store per month."
     },
     {
       "_key": "id",
       "_type": "internationalizedArrayTextValue",
-      "value": "Produk SaaS komersial berupa platform manajemen retail multitenant yang dirancang sebagai mini ERP untuk bisnis retail kecil hingga menengah. Berbasis langganan (subscription), dengan setiap toko berjalan dalam konteks tenant yang terisolasi. Sistem ini mencakup siklus operasional penuh - dari pengelolaan produk dan supplier, purchase order, penerimaan barang, produksi, dan penjualan dengan shift kasir, hingga jurnal akuntansi otomatis, laporan keuangan, pemantauan cashflow, dan dashboard operasional. Modul tambahan mencakup aset tetap, manajemen investasi, penutupan periode, laporan perubahan modal, laporan stok, analitik penjualan multi-tab, dan MCP server built-in untuk query data via AI."
+      "value": "Produk SaaS komersial berupa platform manajemen retail multitenant yang dirancang sebagai mini ERP untuk bisnis retail kecil hingga menengah. Berbasis langganan (subscription), dengan setiap toko berjalan dalam konteks tenant yang terisolasi. Sistem ini mencakup siklus operasional penuh - dari pengelolaan produk dan supplier, purchase order, penerimaan barang, produksi, dan penjualan dengan shift kasir, hingga jurnal akuntansi otomatis, laporan keuangan, pemantauan cashflow, dan dashboard operasional. Modul tambahan mencakup aset tetap, manajemen investasi, penutupan periode, laporan perubahan modal, laporan stok, analitik penjualan multi-tab, dan MCP server built-in untuk query data via AI. Toko baru mendapat masa coba gratis 30 hari, lalu membayar per toko per bulan."
     }
   ],
   "id": "3f7a1c2e-8b4d-4e9f-a6c5-2d1e0f3b7a9c",
   "image": {
-    "imageAlt": "Retailku Image",
+    "imageAlt": "Retailku landing page (retailku.com) in the Nota Warung receipt style",
     "imageSrc": "/images/projects/retailku.png",
     "label": "Retailku"
   },
@@ -277,6 +283,38 @@
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
           "value": "Versi Android: penerimaan barang, stok produk, dan koreksi stok."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/landing-hp.png",
+      "alt": "Retailku landing page on a phone - hero, four-step flow, pricing",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Landing page on a phone: receipt-style hero, the four-step flow, and price-tag pricing."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Landing page di HP: hero bergaya struk, alur empat langkah, dan harga model label gantung."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/landing-desktop-harga.png",
+      "alt": "Retailku landing page on desktop - pricing and cashier apps",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Landing page on desktop: per-store pricing and the cashier app section (Windows, Android, macOS & Linux, coming soon)."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Landing page di desktop: harga per toko dan bagian aplikasi kasir (Windows, Android, macOS & Linux, segera)."
         }
       ]
     }
