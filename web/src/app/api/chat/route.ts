@@ -5,10 +5,16 @@ import { Ratelimit } from "@upstash/ratelimit";
 import { Redis } from "@upstash/redis";
 import { buildSystemPrompt, buildProjectDetail } from "@/data/getSystemPrompt";
 import { matchProjects } from "@/data/matchProjects";
+import { describeModelError, shouldTryNextModel } from "@/lib/chatFallback";
 
 export const runtime = "nodejs";
 
 const MAX_HISTORY = 10;
+
+// One slow or stuck provider shouldn't use up the whole request. The SDK's own
+// retries are off: by default it retries 5xx on the same model for up to an
+// hour, which would stop the fallback list from ever being reached.
+const MODEL_TIMEOUT_MS = 20_000;
 
 const ALL_MODELS_EXHAUSTED = "ALL_MODELS_EXHAUSTED";
 
@@ -54,7 +60,7 @@ async function sendWithFallback(
   messages: ChatMessages[],
   systemPrompt: string,
 ): Promise<string> {
-  const modelsToTry = [PRIMARY_MODEL, ...FALLBACK_MODELS];
+  const modelsToTry = [...new Set([PRIMARY_MODEL, ...FALLBACK_MODELS])];
 
   for (const model of modelsToTry) {
     try {
@@ -65,7 +71,7 @@ async function sendWithFallback(
           maxTokens: 800,
           temperature: 0.2,
         },
-      });
+      }, { timeoutMs: MODEL_TIMEOUT_MS, retries: { strategy: "none" } });
       const completion = result as ChatCompletion;
       const content = completion.choices[0]?.message?.content?.trim();
 
@@ -76,9 +82,10 @@ async function sendWithFallback(
 
       return content;
     } catch (err: unknown) {
-      const status = (err as { statusCode?: number }).statusCode;
-      if (status === 429 || status === 404) {
-        console.warn(`Model ${model} failed (${status}), trying next...`);
+      if (shouldTryNextModel(err)) {
+        console.warn(
+          `Model ${model} failed (${describeModelError(err)}), trying next...`,
+        );
         continue;
       }
       throw err;
