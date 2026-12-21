@@ -95,6 +95,7 @@ const handler = createMcpHandler((server) => {
         status: project.status,
         shortDesc: en(project.shortDesc as unknown as InternationalizedArray[]),
         fullDesc: en(project.fullDesc as unknown as InternationalizedArray[]),
+        why: project.why ? en(project.why as unknown as InternationalizedArray[]) : null,
         techStack: project.techStack,
         categories: project.categories,
         features: project.features?.map((f) => f.en),

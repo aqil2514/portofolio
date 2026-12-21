@@ -62,7 +62,8 @@ function buildProjects() {
       const src = p.sourceCode ? ` | Source: ${p.sourceCode}` : "";
       const stack = p.techStack?.slice(0, 5).join(", ");
       const desc = en(p.shortDesc as unknown as { _key: string; value: string }[]);
-      return `- ${p.title} (${p.status})${live}${site}${src}\n  Stack: ${stack}\n  Desc: ${desc}`;
+      const why = p.why ? `\n  Why built: ${en(p.why as unknown as { _key: string; value: string }[])}` : "";
+      return `- ${p.title} (${p.status})${live}${site}${src}\n  Stack: ${stack}\n  Desc: ${desc}${why}`;
     })
     .join("\n");
 }

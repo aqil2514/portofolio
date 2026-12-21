@@ -58,6 +58,9 @@ export interface ProjectCard {
   /** Short description */
   shortDesc: InternationalizedArray[];
 
+  /** Alasan proyek dibuat (opsional); kotak "Kenapa dibuat" tidak tampil kalau kosong */
+  why?: InternationalizedArray[];
+
   /** Full description for detail modal/page */
   fullDesc?: InternationalizedArray[];
 

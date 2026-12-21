@@ -427,6 +427,18 @@
       "value": "Produk SaaS komersial - platform manajemen retail multitenant berbasis langganan sebagai mini ERP, mencakup pembelian, stok, produksi, penjualan, jurnal akuntansi, dan laporan keuangan."
     }
   ],
+  "why": [
+    {
+      "_key": "en",
+      "_type": "internationalizedArrayTextValue",
+      "value": "I built Retailku to keep the books of my own print and photocopy shop, which runs on it every day."
+    },
+    {
+      "_key": "id",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Saya membangun Retailku untuk pembukuan warung print dan fotocopy saya sendiri, dan warung itu memakainya setiap hari."
+    }
+  ],
   "sourceCode": null,
   "status": "live",
   "subDemos": [
