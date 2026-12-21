@@ -149,7 +149,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
           href={project.liveUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-white px-4 py-3 text-sm font-medium text-[#183852] transition hover:bg-white/90 sm:flex-none"
+          className="flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-white px-4 py-3 text-sm font-medium text-[#183852] transition hover:bg-white/90 sm:flex-none"
         >
           {isDownloadUrl(project.liveUrl) ? (
             <>
@@ -167,7 +167,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
           href={project.websiteUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex flex-1 items-center justify-center gap-2 rounded-xl border border-white/30 bg-white/5 px-4 py-3 text-sm font-medium text-white transition hover:bg-white/10 sm:flex-none"
+          className="flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-white/30 bg-white/5 px-4 py-3 text-sm font-medium text-white transition hover:bg-white/10 sm:flex-none"
         >
           <ExternalLink className="size-4" /> {t("visit")}
         </a>
@@ -177,7 +177,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
           href={project.sourceCode}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex flex-1 items-center justify-center gap-2 rounded-xl border border-white/30 bg-white/5 px-4 py-3 text-sm font-medium text-white transition hover:bg-white/10 sm:flex-none"
+          className="flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-white/30 bg-white/5 px-4 py-3 text-sm font-medium text-white transition hover:bg-white/10 sm:flex-none"
         >
           <Code2 className="size-4" /> {t("source")}
         </a>
@@ -225,7 +225,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
               </div>
             )}
           </div>
-          {hasActions && <div className="mt-5 flex gap-2 lg:mt-0">{actions}</div>}
+          {hasActions && <div className="mt-5 flex flex-wrap gap-2 lg:mt-0 lg:shrink-0">{actions}</div>}
         </header>
 
         <div className="relative mt-7 aspect-[16/10] overflow-hidden rounded-2xl border border-white/20 bg-white/5 sm:aspect-[2/1]">
@@ -388,7 +388,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
               </div>
 
               {hasActions && (
-                <div className="mt-5 flex gap-2 [&>a]:flex-1">{actions}</div>
+                <div className="mt-5 flex flex-wrap gap-2 [&>a]:flex-1">{actions}</div>
               )}
             </div>
           </aside>
