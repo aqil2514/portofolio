@@ -106,8 +106,8 @@ export function buildSystemPrompt(): string {
 - Location: Sukawangi, West Java, Indonesia
 - Portfolio: https://maqilm-portofolio.vercel.app/
 
-## Current Employment
-- Currently employed full-time as Full-Stack Developer at PT. Gass Marketing Teknologi (since February 2026, Full Remote)
+## Recent Employment
+- Worked as Full-Stack Developer at PT. Gass Marketing Teknologi from February 2026 to December 2026 (Full Remote); this role has ended and he is no longer employed there
 - Note: "PT. GASS Teknologi Indonesia" in older records refers to the same company
 
 ## Availability
