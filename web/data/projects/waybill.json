@@ -18,10 +18,22 @@
       "id": "Panel Label Kirim: unduh video dengan cek SHA-256, salin judul, deskripsi, atau caption, buka folder unduhan atau halaman unggah platform, tandai video terjadwal, atur jam per video dan per platform, lalu simpan URL video setelah tayang."
     },
     {
+      "_key": "b7e2c4a91f30",
+      "_type": "feature",
+      "en": "Send to YouTube from the Label Kirim panel: a dialog pre-filled from the video's data (title, description, publish date and time in WIB, category, thumbnail) uploads the video with a resumable upload, schedules it so YouTube publishes it on time, shows progress, resumes after a dropped connection without sending the same video twice, and records it as scheduled with its URL.",
+      "id": "Kirim ke YouTube dari panel Label Kirim: dialog yang terisi dari data video (judul, deskripsi, tanggal dan jam tayang dalam WIB, kategori, thumbnail) mengunggah video secara resumable, menjadwalkannya agar YouTube menayangkannya sendiri pada waktunya, menampilkan kemajuan, melanjutkan saat koneksi putus tanpa mengirim video yang sama dua kali, lalu mencatatnya sebagai terjadwal beserta alamat videonya."
+    },
+    {
+      "_key": "c41d8f06e5a2",
+      "_type": "feature",
+      "en": "Connect a YouTube channel per account in Settings with Google sign-in (OAuth with a 127.0.0.1 loopback address and PKCE), opened in that account's browser profile, plus Reconnect and Disconnect (which revokes access), a card for the user's own Google Cloud credentials, and per-account defaults for category and the AI-content option.",
+      "id": "Sambungkan channel YouTube per akun di Pengaturan lewat login Google (OAuth dengan alamat balik 127.0.0.1 dan PKCE) yang dibuka di profil browser akun itu, lengkap dengan Sambungkan ulang dan Putuskan (mencabut izin), kartu untuk kredensial Google Cloud milik pengguna sendiri, serta bawaan kategori dan pilihan konten AI per akun."
+    },
+    {
       "_key": "1560620e9d87",
       "_type": "feature",
-      "en": "Upload pages open in the right Chrome or Edge profile for each account, so the browser is already signed in to the correct channel; uploading itself stays manual on each platform.",
-      "id": "Halaman unggah dibuka di profil Chrome atau Edge yang sesuai untuk tiap akun, sehingga browser sudah masuk ke akun yang benar; unggahnya sendiri tetap dilakukan manual di tiap platform."
+      "en": "For Instagram, TikTok, and Facebook, upload pages open in the right Chrome or Edge profile for each account, so the browser is already signed in to the correct channel; uploading to those platforms stays manual.",
+      "id": "Untuk Instagram, TikTok, dan Facebook, halaman unggah dibuka di profil Chrome atau Edge yang sesuai untuk tiap akun, sehingga browser sudah masuk ke akun yang benar; unggah ke platform itu tetap dilakukan manual."
     },
     {
       "_key": "a83c1b4e9630",
@@ -32,8 +44,8 @@
     {
       "_key": "5f3484a27c3a",
       "_type": "feature",
-      "en": "Native Rust layer (Tauri commands) that talks to R2 through the S3 API, scans folders, updates manifest.json, and verifies downloads with SHA-256; R2 keys are entered in Settings and stored only on the user's computer.",
-      "id": "Lapisan Rust native (command Tauri) yang mengakses R2 lewat API S3, memindai folder, memperbarui manifest.json, dan memverifikasi unduhan dengan SHA-256; kunci R2 diisi di halaman Pengaturan dan hanya tersimpan di komputer pengguna."
+      "en": "Native Rust layer (Tauri commands) that talks to R2 through the S3 API, scans folders, updates manifest.json, and verifies downloads with SHA-256; the R2 secret key and YouTube sign-in tokens are kept only on the user's computer, in Windows Credential Manager, and an older key in the settings file is moved there on first launch.",
+      "id": "Lapisan Rust native (command Tauri) yang mengakses R2 lewat API S3, memindai folder, memperbarui manifest.json, dan memverifikasi unduhan dengan SHA-256; kunci rahasia R2 dan izin masuk YouTube hanya tersimpan di komputer pengguna, di Windows Credential Manager, dan kunci lama di berkas pengaturan dipindahkan ke sana saat aplikasi pertama dibuka."
     },
     {
       "_key": "407dd2ab624c",
@@ -46,12 +58,12 @@
     {
       "_key": "en",
       "_type": "internationalizedArrayTextValue",
-      "value": "Waybill is a Windows desktop app that turns per-account video folders in a Cloudflare R2 bucket into an upload queue per account, per date, and per platform (YouTube Shorts, Instagram Reels, TikTok, and Facebook). It was built for a setup where an AI assistant already makes the videos and puts them in R2; Waybill covers the last step, which stays human: forwarding each video to the right account on the right day.\n\nThe app does not upload on its own. It prepares the package instead: it downloads the video and checks it with SHA-256, copies the caption, opens the upload page in the browser profile for that account, and records the status once the video is scheduled and live. It has three pages: Calendar (with the Label Kirim panel), History, and Settings.\n\nWaybill is built with Tauri 2, React 19, TypeScript, Vite, and a Rust layer that reaches R2 through the S3 API. The interface follows the \"Label Kirim\" design (cream, black, yellow, thick lines), which the landing page shares. GitHub Actions runs CI on Windows and builds the installer from a version tag; version 0.1.0 is published on GitHub Releases, and the app checks for signed updates itself. An Android version is postponed for now."
+      "value": "Waybill is a Windows desktop app that turns per-account video folders in a Cloudflare R2 bucket into an upload queue per account, per date, and per platform (YouTube Shorts, Instagram Reels, TikTok, and Facebook). It was built for a setup where an AI assistant already makes the videos and puts them in R2; Waybill covers the last step, which stays with a human: checking each video and forwarding it to the right account on the right day.\n\nSince version 0.1.1, Waybill sends videos to YouTube itself: after the user connects a channel and checks the pre-filled details, it uploads the video, schedules it with its thumbnail, and records the status. For Instagram, TikTok, and Facebook it still prepares the package instead: it downloads the video and checks it with SHA-256, copies the caption, opens the upload page in the browser profile for that account, and records the status once the video is scheduled and live. It has three pages: Calendar (with the Label Kirim panel), History, and Settings.\n\nWaybill is built with Tauri 2, React 19, TypeScript, Vite, and a Rust layer that reaches R2 through the S3 API and YouTube through the YouTube Data API, with secrets kept in Windows Credential Manager. The interface follows the \"Label Kirim\" design (cream, black, yellow, thick lines), which the landing page shares, along with a demo video of sending to YouTube. GitHub Actions runs CI on Windows and builds the installer from a version tag; the latest version is 0.1.1, and the app checks for signed updates itself. An Android version is postponed for now."
     },
     {
       "_key": "id",
       "_type": "internationalizedArrayTextValue",
-      "value": "Waybill adalah aplikasi desktop Windows yang mengubah folder video per akun di bucket Cloudflare R2 menjadi antrean unggah per akun, per tanggal, dan per platform (YouTube Shorts, Instagram Reels, TikTok, dan Facebook). Aplikasi ini dibuat untuk alur di mana asisten AI sudah membuat videonya dan menaruhnya di R2; Waybill mengurus langkah terakhir yang tetap dikerjakan manusia, yaitu meneruskan tiap video ke akun yang benar pada hari yang benar.\n\nWaybill tidak mengunggah sendiri. Ia menyiapkan paketnya: mengunduh video dan mengeceknya dengan SHA-256, menyalin caption, membuka halaman unggah di profil browser akun itu, lalu mencatat status setelah video dijadwalkan dan tayang. Aplikasinya punya tiga halaman: Kalender (dengan panel Label Kirim), Riwayat, dan Pengaturan.\n\nWaybill dibangun dengan Tauri 2, React 19, TypeScript, Vite, dan lapisan Rust yang mengakses R2 lewat API S3. Tampilannya memakai desain \"Label Kirim\" (krem, hitam, kuning, garis tebal), yang juga dipakai landing page-nya. GitHub Actions menjalankan CI di Windows dan membangun pemasang dari tag versi; versi 0.1.0 sudah terbit di GitHub Releases, dan aplikasi memeriksa pembaruan bertanda tangan sendiri. Versi Android ditunda dulu."
+      "value": "Waybill adalah aplikasi desktop Windows yang mengubah folder video per akun di bucket Cloudflare R2 menjadi antrean unggah per akun, per tanggal, dan per platform (YouTube Shorts, Instagram Reels, TikTok, dan Facebook). Aplikasi ini dibuat untuk alur di mana asisten AI sudah membuat videonya dan menaruhnya di R2; Waybill mengurus langkah terakhir yang tetap dipegang manusia, yaitu memeriksa tiap video dan meneruskannya ke akun yang benar pada hari yang benar.\n\nSejak versi 0.1.1, Waybill mengirim video ke YouTube sendiri: setelah pengguna menyambungkan channel dan memeriksa isian yang sudah terisi, Waybill mengunggah video, menjadwalkannya lengkap dengan thumbnail, lalu mencatat statusnya. Untuk Instagram, TikTok, dan Facebook, Waybill tetap menyiapkan paketnya: mengunduh video dan mengeceknya dengan SHA-256, menyalin caption, membuka halaman unggah di profil browser akun itu, lalu mencatat status setelah video dijadwalkan dan tayang. Aplikasinya punya tiga halaman: Kalender (dengan panel Label Kirim), Riwayat, dan Pengaturan.\n\nWaybill dibangun dengan Tauri 2, React 19, TypeScript, Vite, dan lapisan Rust yang mengakses R2 lewat API S3 serta YouTube lewat YouTube Data API, dengan kunci rahasia disimpan di Windows Credential Manager. Tampilannya memakai desain \"Label Kirim\" (krem, hitam, kuning, garis tebal), yang juga dipakai landing page-nya, lengkap dengan video demo kirim ke YouTube. GitHub Actions menjalankan CI di Windows dan membangun pemasang dari tag versi; versi terbarunya 0.1.1, dan aplikasi memeriksa pembaruan bertanda tangan sendiri. Versi Android ditunda dulu."
     }
   ],
   "id": "9398418a-5330-41b4-a5f7-accf2743f8a5",
@@ -66,12 +78,12 @@
     {
       "_key": "en",
       "_type": "internationalizedArrayTextValue",
-      "value": "A Windows desktop app (Tauri + React + Rust) that turns per-account video folders in Cloudflare R2 into an upload queue per account, date, and platform for YouTube Shorts, Instagram Reels, TikTok, and Facebook, while the upload itself stays manual."
+      "value": "A Windows desktop app (Tauri + React + Rust) that turns per-account video folders in Cloudflare R2 into an upload queue per account, date, and platform; it sends and schedules YouTube Shorts itself, while Instagram Reels, TikTok, and Facebook uploads stay manual."
     },
     {
       "_key": "id",
       "_type": "internationalizedArrayTextValue",
-      "value": "Aplikasi desktop Windows (Tauri + React + Rust) yang mengubah folder video per akun di Cloudflare R2 menjadi antrean unggah per akun, tanggal, dan platform untuk YouTube Shorts, Instagram Reels, TikTok, dan Facebook, sementara unggahnya tetap manual."
+      "value": "Aplikasi desktop Windows (Tauri + React + Rust) yang mengubah folder video per akun di Cloudflare R2 menjadi antrean unggah per akun, tanggal, dan platform; YouTube Shorts dikirim dan dijadwalkan langsung, sementara unggah ke Instagram Reels, TikTok, dan Facebook tetap manual."
     }
   ],
   "why": [
@@ -97,6 +109,9 @@
     "Vite",
     "React Router",
     "Cloudflare R2",
+    "YouTube Data API",
+    "Google OAuth",
+    "Windows Credential Manager",
     "GitHub Actions",
     "GitHub Pages"
   ],
