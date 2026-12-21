@@ -62,7 +62,8 @@ function buildProjects() {
       const src = p.sourceCode ? ` | Source: ${p.sourceCode}` : "";
       const stack = p.techStack?.slice(0, 5).join(", ");
       const desc = en(p.shortDesc as unknown as { _key: string; value: string }[]);
-      return `- ${p.title} (${p.status})${live}${site}${src}\n  Stack: ${stack}\n  Desc: ${desc}`;
+      const why = p.why ? `\n  Why built: ${en(p.why as unknown as { _key: string; value: string }[])}` : "";
+      return `- ${p.title} (${p.status})${live}${site}${src}\n  Stack: ${stack}\n  Desc: ${desc}${why}`;
     })
     .join("\n");
 }
@@ -105,8 +106,8 @@ export function buildSystemPrompt(): string {
 - Location: Sukawangi, West Java, Indonesia
 - Portfolio: https://maqilm-portofolio.vercel.app/
 
-## Current Employment
-- Currently employed full-time as Full-Stack Developer at PT. Gass Marketing Teknologi (since February 2026, Full Remote)
+## Recent Employment
+- Worked as Full-Stack Developer at PT. Gass Marketing Teknologi from February 2026 to December 2026 (Full Remote); this role has ended and he is no longer employed there
 - Note: "PT. GASS Teknologi Indonesia" in older records refers to the same company
 
 ## Availability
