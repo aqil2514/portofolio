@@ -12,6 +12,7 @@ import financialApp from "../../data/projects/financial-app.json";
 import ajakkita from "../../data/projects/ajakkita.json";
 import studioBayangan from "../../data/projects/studio-bayangan.json";
 import toolbelt from "../../data/projects/toolbelt.json";
+import waybill from "../../data/projects/waybill.json";
 
 // Urutan sesuai waktu dibuat (paling lama di atas). Slug dipakai untuk URL /projects/[slug].
 const projectEntries = [
@@ -28,6 +29,7 @@ const projectEntries = [
   { slug: "ajakkita", data: ajakkita },
   { slug: "studio-bayangan", data: studioBayangan },
   { slug: "toolbelt", data: toolbelt },
+  { slug: "waybill", data: waybill },
 ];
 
 const projectsData = projectEntries.map((e) => e.data);
@@ -44,6 +46,7 @@ export const FEATURED_ORDER = [
   "developer-portfolio-platform",
   "mini-quiz",
   "toolbelt",
+  "waybill",
   "cromachain-presale",
   "internal-operating-system",
   "n8n-automation",
