@@ -264,8 +264,8 @@
         }
       ],
       "company": "PT. Gass Marketing Teknologi",
-      "endDate": null,
-      "isCurrent": true,
+      "endDate": "2026-12-01",
+      "isCurrent": false,
       "jobTitle": [
         {
           "_key": "en",

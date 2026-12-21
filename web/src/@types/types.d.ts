@@ -8,7 +8,19 @@ export interface InternationalizedArray {
   value: string;
 }
 
+export interface AboutCertificate {
+  label: string
+  issuer: string
+  /** Tanggal terbit seperti tertulis di sertifikatnya (YYYY-MM-DD). */
+  issuedAt: string
+  imageSrc: string
+  imageAlt: string
+  link: string
+}
+
 export interface PageAboutTypes {
+  certificates: AboutCertificate[]
+
   coreSkill: {
     skillField: string
     skillLevel: "beginner" | "intermediate" | "advanced"

@@ -26,9 +26,6 @@
     "sendMessage": "Kirim pesan"
   },
   "AboutPage": {
-    "productPhilosophy": "Filosofi Produk",
-    "coreSkill": "Skil Utama",
-    "learningSkill": "Skill yang Dipelajari",
     "certificates": "Sertifikat",
     "viewCertificate": "Lihat Sertifikat →",
     "whoAmIseeCV": "Lihat CV",
@@ -42,7 +39,24 @@
       "copy": "Salin",
       "copied": "Tersalin!",
       "note": "Read-only, tidak butuh autentikasi. Dibatasi rate limit untuk mencegah penyalahgunaan."
-    }
+    },
+    "headline": "Orang di balik proyeknya",
+    "location": "Sukawangi, Jawa Barat",
+    "codingSince": "Menulis kode sejak {year}",
+    "projectCount": "{count} proyek di katalog",
+    "educationShort": "S1 Tarjamah, UIN Jakarta",
+    "experience": "Pengalaman",
+    "education": "Pendidikan",
+    "skills": "Keahlian",
+    "gpa": "IPK {gpa}",
+    "view": "Lihat",
+    "levels": {
+      "advanced": "Mahir",
+      "intermediate": "Menengah",
+      "beginner": "Pemula"
+    },
+    "homePointerTitle": "Prinsip kerja dan MCP server",
+    "homePointer": "ada di Beranda, jadi tidak diulang di sini."
   },
   "ProjectsPage": {
     "title": "Proyek Saya",

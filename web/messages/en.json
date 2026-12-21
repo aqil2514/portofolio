@@ -26,9 +26,6 @@
     "sendMessage": "Send a message"
   },
   "AboutPage": {
-    "productPhilosophy": "Product Philosophy",
-    "coreSkill": "Core Skill",
-    "learningSkill": "Learning Skills",
     "certificates": "Certificates",
     "viewCertificate": "View Certificate →",
     "whoAmIseeCV": "View CV",
@@ -42,7 +39,24 @@
       "copy": "Copy",
       "copied": "Copied!",
       "note": "Read-only, no authentication required. Rate-limited to prevent abuse."
-    }
+    },
+    "headline": "The person behind the projects",
+    "location": "Sukawangi, West Java",
+    "codingSince": "Writing code since {year}",
+    "projectCount": "{count} projects in the catalog",
+    "educationShort": "BA in Tarjamah, UIN Jakarta",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "gpa": "GPA {gpa}",
+    "view": "View",
+    "levels": {
+      "advanced": "Advanced",
+      "intermediate": "Intermediate",
+      "beginner": "Beginner"
+    },
+    "homePointerTitle": "Working principles and the MCP server",
+    "homePointer": "are on the Home page, so they aren't repeated here."
   },
   "ProjectsPage": {
     "title": "My Projects",
