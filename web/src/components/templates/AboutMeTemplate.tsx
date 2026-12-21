@@ -1,45 +1,80 @@
-import { VARIABLE_COLOR } from "@/constant/variables";
-import { MainContainer } from "../layouts/containers/MainContainer";
-import { BallAnimation } from "@/featured/AboutMe/BallAnimation";
-import { fontCinzel } from "@/constant/fonts";
-import { RoadmapTimeline } from "@/featured/AboutMe/RoadmapTimeline";
-import { WhoAmI } from "@/featured/AboutMe/WhoAmI";
-import { CoreSkills } from "@/featured/AboutMe/CoreSkill";
-import { ProductPhilosophy } from "@/featured/AboutMe/ProductPhilosophy";
-import { McpServer } from "@/featured/AboutMe/McpServer";
-import { PageAboutTypes } from "@/@types/types";
-import { AboutMeProvider } from "@/featured/AboutMe/provider";
-import { getInternationalizationValue } from "@/utils/getInternationalizationValue";
+import * as motion from "motion/react-client";
+import { getTranslations } from "next-intl/server";
+import { Locale, PageAboutTypes } from "@/@types/types";
 import { LocaleLang } from "@/@types/General";
+import { fontCinzel } from "@/constant/fonts";
+import { cn } from "@/lib/utils";
+import { getPortfolio } from "@/data/getPortfolio";
+import { getProjectsData } from "@/data/getProjects";
+import { MobileCvButtons, ProfileCard } from "@/featured/AboutMe/profil/ProfileCard";
+import {
+  CertificatesBlock,
+  EducationBlock,
+  ExperienceBlock,
+  HomePointer,
+  ProfileIntro,
+  SkillsBlock,
+} from "@/featured/AboutMe/profil/ProfileSections";
+import { pickLocale } from "@/featured/AboutMe/profil/format";
 
 interface Props {
   data: PageAboutTypes;
   locale: LocaleLang;
 }
 
+/**
+ * About model "Lembar Profil": kartu profil di kiri (foto, data singkat, CV),
+ * isi seperti CV yang dirapikan di kanan. Prinsip kerja dan MCP server ada di Beranda.
+ */
 export default async function AboutMeTemplate({ data, locale }: Props) {
+  const loc = locale as Locale;
+  const t = await getTranslations("AboutPage");
+  const portfolio = getPortfolio();
+  const codingSince =
+    data.roadmapTimeline.map((r) => r.date).sort()[0]?.slice(0, 4) ?? "2023";
+
   return (
-    <AboutMeProvider data={data}>
-      <MainContainer
-        style={{
-          background: VARIABLE_COLOR.BLUE_DARK,
-        }}
-        className="relative space-y-12"
+    <div className="relative overflow-x-clip text-white">
+      <motion.div
+        initial={{ opacity: 0, y: 16 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.45 }}
+        className="relative z-10 mx-auto w-full max-w-[1200px] px-[18px] pb-20 sm:px-6 lg:px-10"
       >
-        <BallAnimation>
-          <h1 className={fontCinzel.className + "text-3xl font-bold"}>
-            {getInternationalizationValue(data.hero.title, locale)}
-          </h1>
-          <p className="text-white/90 text-sm sm:text-base">
-            {getInternationalizationValue(data.hero.description, locale)}
+        <header className="pt-[72px] pb-[22px] sm:pt-24 sm:pb-9">
+          <p className="text-xs font-medium tracking-[0.16em] text-white/55 uppercase">
+            {pickLocale(data.hero.title, loc)}
           </p>
-        </BallAnimation>
-        <WhoAmI />
-        <CoreSkills data={data} />
-        <McpServer />
-        <ProductPhilosophy data={data} locale={locale} />
-        <RoadmapTimeline />
-      </MainContainer>
-    </AboutMeProvider>
+          <h1
+            className={cn(
+              fontCinzel.className,
+              "mt-2 text-[30px] leading-[1.1] font-bold sm:text-[40px] lg:text-[46px]"
+            )}
+          >
+            {t("headline")}
+          </h1>
+        </header>
+
+        <div className="lg:flex lg:items-start lg:gap-12">
+          <div className="lg:w-[340px] lg:shrink-0">
+            <ProfileCard
+              locale={loc}
+              codingSince={codingSince}
+              projectCount={getProjectsData().length}
+            />
+            <MobileCvButtons locale={loc} />
+          </div>
+
+          <div className="mt-[26px] min-w-0 flex-1 lg:mt-0">
+            <ProfileIntro data={data} locale={loc} />
+            <ExperienceBlock items={portfolio.experience.items} locale={loc} />
+            <EducationBlock items={portfolio.education.items} locale={loc} />
+            <SkillsBlock skills={data.coreSkill} />
+            <CertificatesBlock certificates={data.certificates} locale={loc} />
+            <HomePointer />
+          </div>
+        </div>
+      </motion.div>
+    </div>
   );
 }

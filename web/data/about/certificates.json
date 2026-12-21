@@ -1,0 +1,42 @@
+[
+  {
+    "label": "Responsive Web Design",
+    "issuer": "freeCodeCamp",
+    "issuedAt": "2023-03-21",
+    "imageSrc": "/images/about/roadmap-0-cert-0.webp",
+    "imageAlt": "Sertifikat Responsive Web Design dari freeCodeCamp",
+    "link": "https://www.freecodecamp.org/certification/aqil2514/responsive-web-design"
+  },
+  {
+    "label": "JavaScript Algorithms and Data Structures",
+    "issuer": "freeCodeCamp",
+    "issuedAt": "2023-04-01",
+    "imageSrc": "/images/about/roadmap-1-cert-0.webp",
+    "imageAlt": "Sertifikat JavaScript Algorithms and Data Structures dari freeCodeCamp",
+    "link": "https://www.freecodecamp.org/certification/aqil2514/javascript-algorithms-and-data-structures"
+  },
+  {
+    "label": "Intro to Software Engineering",
+    "issuer": "RevoU",
+    "issuedAt": "2023-05-26",
+    "imageSrc": "/images/about/roadmap-0-cert-2.jpg",
+    "imageAlt": "Sertifikat Intro to Software Engineering dari RevoU",
+    "link": "https://drive.google.com/file/d/1-SxiOh16IEDbR-8PMRI9gy5FvV3lUT1f/view?usp=drive_fs"
+  },
+  {
+    "label": "Frontend in Website Development",
+    "issuer": "MySkill",
+    "issuedAt": "2024-12-12",
+    "imageSrc": "/images/about/roadmap-0-cert-1.jpg",
+    "imageAlt": "Sertifikat Frontend in Website Development dari MySkill",
+    "link": "https://drive.google.com/file/d/1-VJsAg9OtqkArabLnxnWfSx0DnD4eI4f/view?usp=drive_fs"
+  },
+  {
+    "label": "Front End Development Libraries",
+    "issuer": "freeCodeCamp",
+    "issuedAt": "2024-12-25",
+    "imageSrc": "/images/about/roadmap-4-cert-0.jpg",
+    "imageAlt": "Sertifikat Front End Development Libraries dari freeCodeCamp",
+    "link": "https://www.freecodecamp.org/certification/aqil2514/front-end-development-libraries"
+  }
+]
