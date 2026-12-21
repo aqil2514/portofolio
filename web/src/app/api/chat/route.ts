@@ -21,10 +21,15 @@ const ALL_MODELS_EXHAUSTED = "ALL_MODELS_EXHAUSTED";
 const PRIMARY_MODEL =
   process.env.OPENROUTER_MODEL ?? "google/gemma-4-31b-it:free";
 
+// Free models from different upstream providers, so one provider's outage
+// or rate limit doesn't take them all down. `openrouter/free` is last: it
+// picks any free model that is up at the moment.
 const FALLBACK_MODELS = [
+  "z-ai/glm-5.3-flash:free",
+  "nvidia/nemotron-3.5-lightning:free",
   "google/gemma-4-26b-a4b-it:free",
-  "nvidia/nemotron-3-ultra-550b-a55b:free",
-  "nvidia/nemotron-3-super-120b-a12b:free",
+  "z-ai/glm-5.3:free",
+  "openrouter/free",
 ];
 
 const client = new OpenRouter({
@@ -68,7 +73,10 @@ async function sendWithFallback(
         chatRequest: {
           model,
           messages: [{ role: "system", content: systemPrompt }, ...messages],
-          maxTokens: 800,
+          // Some free models always reason, and reasoning counts toward
+          // maxTokens; low effort leaves room for the actual answer.
+          maxTokens: 1500,
+          reasoning: { effort: "low" },
           temperature: 0.2,
         },
       }, { timeoutMs: MODEL_TIMEOUT_MS, retries: { strategy: "none" } });
