@@ -74,6 +74,18 @@
       "value": "Aplikasi desktop Windows (Tauri + React + Rust) yang mengubah folder video per akun di Cloudflare R2 menjadi antrean unggah per akun, tanggal, dan platform untuk YouTube Shorts, Instagram Reels, TikTok, dan Facebook, sementara unggahnya tetap manual."
     }
   ],
+  "why": [
+    {
+      "_key": "en",
+      "_type": "internationalizedArrayTextValue",
+      "value": "I make content with AI for four niches across several platforms, and I built Waybill to manage it: an AI assistant makes the videos and uploads them to Cloudflare R2, and I forward each one to its platform."
+    },
+    {
+      "_key": "id",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Saya membangun konten dengan AI untuk empat niche di berbagai platform, dan Waybill saya buat untuk mengelolanya: asisten AI membuat video lalu mengunggahnya ke Cloudflare R2, sedangkan saya meneruskannya ke tiap platform."
+    }
+  ],
   "sourceCode": "https://github.com/aqil2514/waybill",
   "status": "live",
   "subDemos": [],

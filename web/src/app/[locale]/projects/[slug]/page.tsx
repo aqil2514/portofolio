@@ -89,6 +89,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
   const fullDesc = project.fullDesc
     ? getInternationalizationValue(project.fullDesc, locale)
     : "";
+  const why = project.why ? getInternationalizationValue(project.why, locale) : "";
   const paragraphs = (fullDesc || shortDesc).split("\n\n").filter(Boolean);
   const demos = (project.subDemos ?? []).filter((d) => d.videoUrl);
   const screenshots = (project.screenshots ?? [])
@@ -210,6 +211,14 @@ export default async function ProjectDetailPage({ params }: PageProps) {
             <p className="mt-4 max-w-3xl text-[15px] font-light leading-relaxed text-white/85 sm:text-lg">
               {shortDesc}
             </p>
+            {why && (
+              <div className="mt-5 max-w-3xl rounded-r-xl border-l-4 border-amber-200/70 bg-white/[0.06] px-4 py-3">
+                <h2 className="text-[11px] font-medium uppercase tracking-[0.14em] text-amber-200">
+                  {t("why")}
+                </h2>
+                <p className="mt-1.5 text-[15px] leading-relaxed text-white/90">{why}</p>
+              </div>
+            )}
           </div>
           {hasActions && <div className="mt-5 flex gap-2 lg:mt-0">{actions}</div>}
         </header>

@@ -81,6 +81,18 @@
       "value": "Aplikasi desktop Windows (Tauri + React + Rust) berisi alat AI yang berjalan offline: upscale gambar dengan Real-ESRGAN, hapus latar dengan MODNet dan ISNet, pembuat pas foto siap cetak, dan transkrip whisper.cpp ke .txt atau .srt."
     }
   ],
+  "why": [
+    {
+      "_key": "en",
+      "_type": "internationalizedArrayTextValue",
+      "value": "I built Toolbelt for my own shop, which offers photocopying and printing, to speed up its daily work. The tools will keep growing as the shop grows."
+    },
+    {
+      "_key": "id",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Saya membuat Toolbelt untuk warung saya sendiri, yang melayani fotocopy dan percetakan, supaya prosesnya lebih cepat. Alat-alatnya akan terus bertambah seiring warung berjalan."
+    }
+  ],
   "sourceCode": "https://github.com/aqil2514/toolbelt",
   "status": "live",
   "subDemos": [],

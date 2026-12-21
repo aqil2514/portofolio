@@ -141,6 +141,18 @@
       "value": "Aplikasi keuangan pribadi open source (MIT) untuk Windows, macOS, Linux, dan Android, dulu bernama Financial App (Tauri + Next.js di desktop, Expo di Android, SQLite lokal), yang berkembang jadi sistem multi-aplikasi kecil: pencatatan utang-piutang, investasi, dan valas berlifecycle, Cloudflare Worker live untuk sinkronisasi cloud, MCP server pribadi dengan 55 tools, dan integrasi MCP client untuk menarik data cashflow dari Retailku."
     }
   ],
+  "why": [
+    {
+      "_key": "en",
+      "_type": "internationalizedArrayTextValue",
+      "value": "I have tracked my personal money in and out for more than three years, and I built Kantong Warna for that record."
+    },
+    {
+      "_key": "id",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Saya sudah mencatat uang masuk dan keluar pribadi lebih dari tiga tahun, dan Kantong Warna saya buat untuk catatan itu."
+    }
+  ],
   "sourceCode": "https://github.com/aqil2514/kantong-warna",
   "status": "live",
   "subDemos": [],
