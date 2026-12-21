@@ -21,6 +21,7 @@ import { StatusBadge } from "@/featured/Projects/catalog/StatusBadge";
 import { CatalogCard } from "@/featured/Projects/catalog/CatalogCard";
 import { FeatureList } from "@/featured/ProjectDetail/FeatureList";
 import { ScreenshotGallery } from "@/featured/ProjectDetail/ScreenshotGallery";
+import { AccountList } from "@/featured/ProjectDetail/AccountList";
 
 interface PageProps {
   params: Promise<{ locale: string; slug: string }>;
@@ -102,6 +103,9 @@ export default async function ProjectDetailPage({ params }: PageProps) {
   const features = (project.features ?? [])
     .map((f) => ({ key: f._key, text: f[locale] }))
     .filter((f) => f.text);
+  const accounts = (project.accounts ?? [])
+    .map((g) => ({ ...g, links: g.links.filter((l) => l.url) }))
+    .filter((g) => g.links.length > 0);
 
   // Urutan sebelum/berikutnya dan proyek lainnya mengikuti urutan "Unggulan" di halaman Projects.
   const all = getProjectsData();
@@ -118,6 +122,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
     { id: "screenshot", label: t("jumpGallery"), show: screenshots.length > 0 },
     { id: "demo", label: t("jumpDemos"), show: demos.length > 0 },
     { id: "fitur", label: t("jumpFeatures"), show: features.length > 0 },
+    { id: "akun", label: t("jumpAccounts"), show: accounts.length > 0 },
     { id: "teknologi", label: t("jumpTech"), show: true },
   ].filter((j) => j.show);
 
@@ -317,6 +322,13 @@ export default async function ProjectDetailPage({ params }: PageProps) {
             {features.length > 0 && (
               <Section id="fitur" title={t("features")}>
                 <FeatureList items={features} />
+              </Section>
+            )}
+
+            {accounts.length > 0 && (
+              <Section id="akun" title={t("accounts")}>
+                <p className="-mt-2 mb-4 text-sm text-white/70">{t("accountsNote")}</p>
+                <AccountList groups={accounts} />
               </Section>
             )}
           </div>

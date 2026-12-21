@@ -141,6 +141,9 @@
     "screenshots": "Screenshots",
     "jumpGallery": "Screenshots",
     "download": "Download app",
+    "accounts": "Used on these accounts",
+    "accountsNote": "Content accounts whose videos are forwarded with this app.",
+    "jumpAccounts": "Accounts",
     "why": "Why I built it"
   }
 }
