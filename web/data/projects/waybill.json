@@ -88,5 +88,82 @@
     "GitHub Actions",
     "GitHub Pages"
   ],
-  "title": "Waybill"
+  "title": "Waybill",
+  "accounts": [
+    {
+      "name": "Religi",
+      "links": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/@pelitasabit",
+          "label": "@pelitasabit"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@m.aqilm19",
+          "label": "@m.aqilm19"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/people/Siraman-Rohani/61596688757155/",
+          "label": "Siraman Rohani"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/aqil.co.id/",
+          "label": "@aqil.co.id"
+        }
+      ]
+    },
+    {
+      "name": "Retailku",
+      "links": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/@retailku",
+          "label": "@retailku"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@retailku.com",
+          "label": "@retailku.com"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/retail.ku/",
+          "label": "@retail.ku"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/people/Retailku/61588715176625/",
+          "label": "Retailku"
+        }
+      ]
+    },
+    {
+      "name": "Teman Pulang",
+      "links": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@temanpulang03",
+          "label": "@temanpulang03"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/@temanpulang03",
+          "label": "@temanpulang03"
+        }
+      ]
+    },
+    {
+      "name": "Iseng Nanya",
+      "links": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/@isengnanya_id",
+          "label": "@isengnanya_id"
+        }
+      ]
+    }
+  ]
 }

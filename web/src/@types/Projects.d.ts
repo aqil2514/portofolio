@@ -37,6 +37,22 @@ export interface ProjectScreenshot {
   caption?: InternationalizedArray[];
 }
 
+export type AccountPlatform = "youtube" | "tiktok" | "instagram" | "facebook";
+
+/** Satu tautan akun konten (tanpa angka pengikut, karena cepat basi) */
+export interface ProjectAccountLink {
+  platform: AccountPlatform;
+  url: string;
+  /** Teks yang tampil, misalnya @handle atau nama halaman */
+  label: string;
+}
+
+/** Akun konten per niche yang memakai proyek ini */
+export interface ProjectAccountGroup {
+  name: string;
+  links: ProjectAccountLink[];
+}
+
 export interface ProjectFeatures {
   en: string;
   id: string;
@@ -85,6 +101,9 @@ export interface ProjectCard {
 
   liveUrl: string | null;
   sourceCode: string | null;
+
+  /** Akun konten yang memakai proyek ini; bagiannya tidak tampil kalau kosong */
+  accounts?: ProjectAccountGroup[];
 
   /** Situs perkenalan (landing page) opsional, tampil sebagai tombol tambahan kalau ada */
   websiteUrl?: string | null;

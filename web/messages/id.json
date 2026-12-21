@@ -140,6 +140,9 @@
     "close": "Tutup",
     "screenshots": "Screenshot",
     "jumpGallery": "Screenshot",
-    "download": "Unduh aplikasi"
+    "download": "Unduh aplikasi",
+    "accounts": "Dipakai di akun ini",
+    "accountsNote": "Akun konten yang videonya diteruskan lewat aplikasi ini.",
+    "jumpAccounts": "Akun"
   }
 }
