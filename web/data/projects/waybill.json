@@ -1,0 +1,92 @@
+{
+  "categories": [
+    "Frontend",
+    "Backend",
+    "Product Engineering"
+  ],
+  "features": [
+    {
+      "_key": "1bdacec7a554",
+      "_type": "feature",
+      "en": "Weekly calendar per account, filled by scanning each account's video folder in a Cloudflare R2 bucket, with a tray of undated videos, a date picker that writes to manifest.json, and a warning for double-booked slots.",
+      "id": "Kalender mingguan per akun yang diisi dari pemindaian folder video tiap akun di bucket Cloudflare R2, lengkap dengan baki video belum bertanggal, pemilih tanggal yang ditulis ke manifest.json, dan peringatan slot kembar."
+    },
+    {
+      "_key": "e48c3852a66e",
+      "_type": "feature",
+      "en": "Label Kirim panel: download the video with a SHA-256 check, copy the title, description, or caption, open the download folder or the platform's upload page, mark the video as scheduled, set the time per video and platform, and save the video URL once it is live.",
+      "id": "Panel Label Kirim: unduh video dengan cek SHA-256, salin judul, deskripsi, atau caption, buka folder unduhan atau halaman unggah platform, tandai video terjadwal, atur jam per video dan per platform, lalu simpan URL video setelah tayang."
+    },
+    {
+      "_key": "1560620e9d87",
+      "_type": "feature",
+      "en": "Upload pages open in the right Chrome or Edge profile for each account, so the browser is already signed in to the correct channel; uploading itself stays manual on each platform.",
+      "id": "Halaman unggah dibuka di profil Chrome atau Edge yang sesuai untuk tiap akun, sehingga browser sudah masuk ke akun yang benar; unggahnya sendiri tetap dilakukan manual di tiap platform."
+    },
+    {
+      "_key": "a83c1b4e9630",
+      "_type": "feature",
+      "en": "History page listing scheduled videos per day with their status (upcoming, live, or past due), a link to open each live video, and R2 storage usage.",
+      "id": "Halaman Riwayat berisi video yang sudah ditandai terjadwal per hari beserta statusnya (akan tayang, sudah tayang, atau lewat tanggal), tautan untuk membuka video yang sudah tayang, dan pemakaian penyimpanan R2."
+    },
+    {
+      "_key": "5f3484a27c3a",
+      "_type": "feature",
+      "en": "Native Rust layer (Tauri commands) that talks to R2 through the S3 API, scans folders, updates manifest.json, and verifies downloads with SHA-256; R2 keys are entered in Settings and stored only on the user's computer.",
+      "id": "Lapisan Rust native (command Tauri) yang mengakses R2 lewat API S3, memindai folder, memperbarui manifest.json, dan memverifikasi unduhan dengan SHA-256; kunci R2 diisi di halaman Pengaturan dan hanya tersimpan di komputer pengguna."
+    },
+    {
+      "_key": "407dd2ab624c",
+      "_type": "feature",
+      "en": "Signed auto-updates from GitHub Releases, CI on windows-latest that builds the frontend and runs the Rust tests, a release workflow that turns a version tag into a draft release with the Windows installer, and a static landing page deployed to GitHub Pages.",
+      "id": "Pembaruan otomatis bertanda tangan dari GitHub Releases, CI di windows-latest yang membangun frontend dan menjalankan test Rust, workflow rilis yang mengubah tag versi menjadi draf rilis berisi pemasang Windows, dan landing page statis yang di-deploy ke GitHub Pages."
+    }
+  ],
+  "fullDesc": [
+    {
+      "_key": "en",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Waybill is a Windows desktop app that turns per-account video folders in a Cloudflare R2 bucket into an upload queue per account, per date, and per platform (YouTube Shorts, Instagram Reels, TikTok, and Facebook). It was built for a setup where an AI assistant already makes the videos and puts them in R2; Waybill covers the last step, which stays human: forwarding each video to the right account on the right day.\n\nThe app does not upload on its own. It prepares the package instead: it downloads the video and checks it with SHA-256, copies the caption, opens the upload page in the browser profile for that account, and records the status once the video is scheduled and live. It has three pages: Calendar (with the Label Kirim panel), History, and Settings.\n\nWaybill is built with Tauri 2, React 19, TypeScript, Vite, and a Rust layer that reaches R2 through the S3 API. The interface follows the \"Label Kirim\" design (cream, black, yellow, thick lines), which the landing page shares. GitHub Actions runs CI on Windows and builds the installer from a version tag; version 0.1.0 is published on GitHub Releases, and the app checks for signed updates itself. An Android version is postponed for now."
+    },
+    {
+      "_key": "id",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Waybill adalah aplikasi desktop Windows yang mengubah folder video per akun di bucket Cloudflare R2 menjadi antrean unggah per akun, per tanggal, dan per platform (YouTube Shorts, Instagram Reels, TikTok, dan Facebook). Aplikasi ini dibuat untuk alur di mana asisten AI sudah membuat videonya dan menaruhnya di R2; Waybill mengurus langkah terakhir yang tetap dikerjakan manusia, yaitu meneruskan tiap video ke akun yang benar pada hari yang benar.\n\nWaybill tidak mengunggah sendiri. Ia menyiapkan paketnya: mengunduh video dan mengeceknya dengan SHA-256, menyalin caption, membuka halaman unggah di profil browser akun itu, lalu mencatat status setelah video dijadwalkan dan tayang. Aplikasinya punya tiga halaman: Kalender (dengan panel Label Kirim), Riwayat, dan Pengaturan.\n\nWaybill dibangun dengan Tauri 2, React 19, TypeScript, Vite, dan lapisan Rust yang mengakses R2 lewat API S3. Tampilannya memakai desain \"Label Kirim\" (krem, hitam, kuning, garis tebal), yang juga dipakai landing page-nya. GitHub Actions menjalankan CI di Windows dan membangun pemasang dari tag versi; versi 0.1.0 sudah terbit di GitHub Releases, dan aplikasi memeriksa pembaruan bertanda tangan sendiri. Versi Android ditunda dulu."
+    }
+  ],
+  "id": "9398418a-5330-41b4-a5f7-accf2743f8a5",
+  "image": {
+    "imageAlt": "Waybill landing page hero",
+    "imageSrc": "/images/projects/waybill.png",
+    "label": "Waybill"
+  },
+  "liveUrl": "https://github.com/aqil2514/waybill/releases/latest",
+  "websiteUrl": "https://aqil2514.github.io/waybill/",
+  "shortDesc": [
+    {
+      "_key": "en",
+      "_type": "internationalizedArrayTextValue",
+      "value": "A Windows desktop app (Tauri + React + Rust) that turns per-account video folders in Cloudflare R2 into an upload queue per account, date, and platform for YouTube Shorts, Instagram Reels, TikTok, and Facebook, while the upload itself stays manual."
+    },
+    {
+      "_key": "id",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Aplikasi desktop Windows (Tauri + React + Rust) yang mengubah folder video per akun di Cloudflare R2 menjadi antrean unggah per akun, tanggal, dan platform untuk YouTube Shorts, Instagram Reels, TikTok, dan Facebook, sementara unggahnya tetap manual."
+    }
+  ],
+  "sourceCode": "https://github.com/aqil2514/waybill",
+  "status": "live",
+  "subDemos": [],
+  "techStack": [
+    "Tauri",
+    "Rust",
+    "React.Js",
+    "TypeScript",
+    "Vite",
+    "React Router",
+    "Cloudflare R2",
+    "GitHub Actions",
+    "GitHub Pages"
+  ],
+  "title": "Waybill"
+}
