@@ -112,8 +112,8 @@
     {
       "_key": "e7f1a2b3c4d6",
       "_type": "feature",
-      "en": "Desktop and Android cashier app (Tauri 2 + React + Rust) on the same API, with a receipt-style design, quick-print buttons, payment, cash opname, cash & funds, goods receiving, and stock correction. Public release is listed as coming soon on the landing page.",
-      "id": "Aplikasi kasir desktop dan Android (Tauri 2 + React + Rust) di atas API yang sama, dengan desain gaya nota, tombol cepat jasa cetak, pembayaran, cash opname, kas & dana, penerimaan barang, dan koreksi stok. Rilis untuk umum tertulis segera di landing page."
+      "en": "Desktop and Android cashier app (Tauri 2 + React + Rust) on the same API, with a receipt-style design, quick-print buttons, payment, cash opname, cash & funds, goods receiving, and stock correction. Released: Android, Windows, and Linux builds can be downloaded from retailku.com.",
+      "id": "Aplikasi kasir desktop dan Android (Tauri 2 + React + Rust) di atas API yang sama, dengan desain gaya nota, tombol cepat jasa cetak, pembayaran, cash opname, kas & dana, penerimaan barang, dan koreksi stok. Sudah rilis: versi Android, Windows, dan Linux bisa diunduh dari retailku.com."
     },
     {
       "_key": "f8a2b3c4d5e8",
@@ -395,22 +395,6 @@
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
           "value": "Landing page di HP: hero bergaya struk, alur empat langkah, dan harga model label gantung."
-        }
-      ]
-    },
-    {
-      "src": "/images/projects/retailku/landing-desktop-harga.png",
-      "alt": "Retailku landing page on desktop - pricing and cashier apps",
-      "caption": [
-        {
-          "_key": "en",
-          "_type": "internationalizedArrayTextValue",
-          "value": "Landing page on desktop: per-store pricing and the cashier app section (Windows, Android, macOS & Linux, coming soon)."
-        },
-        {
-          "_key": "id",
-          "_type": "internationalizedArrayTextValue",
-          "value": "Landing page di desktop: harga per toko dan bagian aplikasi kasir (Windows, Android, macOS & Linux, segera)."
         }
       ]
     }
