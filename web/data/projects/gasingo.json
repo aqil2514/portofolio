@@ -1,0 +1,97 @@
+{
+  "categories": [
+    "Frontend",
+    "Product Engineering"
+  ],
+  "features": [
+    {
+      "_key": "a7c2e9f4b1d3",
+      "_type": "feature",
+      "en": "14 original browser games across genres, including traditional games (Congklak, Suit Jawa, Adu Layangan, Ludo, Snakes and Ladders), Warung Tycoon (simulation), Arus Rakus (arcade), and Bayang Nusa (story-driven ninja RPG), with room to add more.",
+      "id": "14 game browser orisinal lintas genre, di antaranya permainan tradisional (Congklak, Suit Jawa, Adu Layangan, Ludo, Ular Tangga), Warung Tycoon (simulasi), Arus Rakus (arcade), dan Bayang Nusa (RPG ninja bercerita), dan masih bisa bertambah."
+    },
+    {
+      "_key": "b3d8f1a6c5e2",
+      "_type": "feature",
+      "en": "Two game delivery modes — self-contained HTML/CSS/JS games loaded in an iframe, or React component games that are lazy-loaded so their code only downloads on their own page.",
+      "id": "Dua cara memuat game - game HTML/CSS/JS mandiri lewat iframe, atau game berupa komponen React yang dimuat belakangan sehingga kodenya baru diunduh di halaman game itu sendiri."
+    },
+    {
+      "_key": "c9e4a2b7d6f1",
+      "_type": "feature",
+      "en": "Bayang Nusa RPG — 4 acts, 21 missions, 4 bosses, equipment and talents, with game rules separated from the UI and covered by tests, plus save export and import.",
+      "id": "RPG Bayang Nusa - 4 babak, 21 misi, 4 bos, perlengkapan dan bakat, dengan aturan permainan yang dipisah dari tampilan dan diuji, serta ekspor dan impor save."
+    },
+    {
+      "_key": "a8d3f6b1c4e7",
+      "_type": "feature",
+      "en": "Play with friends online (Suit Jawa, Snakes and Ladders, Ludo) through Supabase Realtime, plus optional accounts with cloud saves.",
+      "id": "Main bareng teman secara online (Suit Jawa, Ular Tangga, Ludo) lewat Supabase Realtime, serta akun opsional dengan simpanan cloud."
+    },
+    {
+      "_key": "d5f0b8c3e7a4",
+      "_type": "feature",
+      "en": "Self-made game assets — character sprites rendered with Blender scripts, and music and sound effects synthesized with the Web Audio API.",
+      "id": "Aset game buatan sendiri - sprite karakter dirender dengan skrip Blender, serta musik dan efek suara disintesis lewat Web Audio API."
+    },
+    {
+      "_key": "e1a6c4d9f8b5",
+      "_type": "feature",
+      "en": "Data-driven catalog — adding one entry generates the game page, the game list, and the sitemap.",
+      "id": "Katalog berbasis data - cukup menambah satu entri, halaman game, daftar game, dan sitemap terbentuk otomatis."
+    },
+    {
+      "_key": "f2b7d5e0a9c6",
+      "_type": "feature",
+      "en": "Mobile-friendly play — tap-to-play layer on touch screens so the page can still be scrolled, plus a fullscreen mode with an iOS Safari fallback.",
+      "id": "Nyaman dimainkan di ponsel - lapisan ketuk untuk main di layar sentuh agar halaman tetap bisa digulir, serta mode layar penuh dengan cadangan untuk iOS Safari."
+    }
+  ],
+  "fullDesc": [
+    {
+      "_key": "en",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Gasingo is a free browser game portal with a Nusantara (Indonesian archipelago) flavor. Visitors play original games directly in the browser with nothing to download, from traditional games such as Congklak, Suit Jawa, and Adu Layangan to a ninja RPG, and more may be added over time.\n\nThe site is built with Next.js (App Router), TypeScript, and Tailwind CSS. Game progress is stored in the player's browser, and Supabase powers accounts, cloud saves, and playing against friends. Most games are plain HTML/CSS/JS loaded through an iframe, so each one stays independent; larger games are React components loaded only on their own page.\n\nThe largest game is Bayang Nusa, a turn-based ninja RPG set in the Indonesian archipelago with 4 acts, 21 missions, and 4 bosses. Its rules engine is separated from the UI and tested, its character sprites are rendered with Blender, and its music and effects are synthesized in the browser."
+    },
+    {
+      "_key": "id",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Gasingo adalah portal game browser gratis bernuansa Nusantara. Pengunjung bisa langsung memainkan game orisinal di browser tanpa mengunduh apa pun, mulai dari permainan tradisional seperti Congklak, Suit Jawa, dan Adu Layangan sampai RPG ninja, dan koleksinya masih bisa bertambah.\n\nSitus ini dibangun dengan Next.js (App Router), TypeScript, dan Tailwind CSS. Kemajuan permainan tersimpan di browser pemain, dan Supabase dipakai untuk akun, simpanan cloud, serta main bareng teman. Sebagian besar game memakai HTML/CSS/JS murni yang dimuat lewat iframe sehingga masing-masing berdiri sendiri; game yang lebih besar berupa komponen React yang hanya dimuat di halamannya.\n\nGame terbesarnya adalah Bayang Nusa, RPG ninja Nusantara bergiliran dengan 4 babak, 21 misi, dan 4 bos. Mesin aturannya dipisah dari tampilan dan diuji, sprite karakternya dirender dengan Blender, dan musik serta efeknya disintesis di browser."
+    }
+  ],
+  "id": "8c1f4a7e-3b92-4d6a-9e51-2f7b0c4d8a13",
+  "image": {
+    "imageAlt": "Gasingo Image",
+    "imageSrc": "/images/projects/gasingo.png",
+    "label": "Gasingo"
+  },
+  "liveUrl": "https://gasingo.vercel.app",
+  "shortDesc": [
+    {
+      "_key": "en",
+      "_type": "internationalizedArrayTextValue",
+      "value": "A free browser game portal with a Nusantara (Indonesian archipelago) flavor: original games you can play right away on a phone or computer, nothing to download."
+    },
+    {
+      "_key": "id",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Portal game browser gratis bernuansa Nusantara: game orisinal yang bisa langsung dimainkan dari HP atau komputer, tanpa unduh."
+    }
+  ],
+  "sourceCode": null,
+  "status": "live",
+  "subDemos": [],
+  "techStack": [
+    "Next.js",
+    "React.Js",
+    "TypeScript",
+    "Tailwind CSS",
+    "JavaScript",
+    "HTML Canvas",
+    "Web Audio API",
+    "Blender",
+    "Supabase",
+    "Vercel"
+  ],
+  "title": "Gasingo"
+}

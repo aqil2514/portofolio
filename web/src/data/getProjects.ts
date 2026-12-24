@@ -10,7 +10,7 @@ import cromachainPresale from "../../data/projects/cromachain-presale.json";
 import retailku from "../../data/projects/retailku.json";
 import financialApp from "../../data/projects/financial-app.json";
 import ajakkita from "../../data/projects/ajakkita.json";
-import studioBayangan from "../../data/projects/studio-bayangan.json";
+import gasingo from "../../data/projects/gasingo.json";
 import toolbelt from "../../data/projects/toolbelt.json";
 import waybill from "../../data/projects/waybill.json";
 
@@ -27,7 +27,7 @@ const projectEntries = [
   { slug: "retailku", data: retailku },
   { slug: "financial-app", data: financialApp },
   { slug: "ajakkita", data: ajakkita },
-  { slug: "studio-bayangan", data: studioBayangan },
+  { slug: "gasingo", data: gasingo },
   { slug: "toolbelt", data: toolbelt },
   { slug: "waybill", data: waybill },
 ];
@@ -42,7 +42,7 @@ export const FEATURED_ORDER = [
   "retailku",
   "financial-app",
   "ajakkita",
-  "studio-bayangan",
+  "gasingo",
   "developer-portfolio-platform",
   "mini-quiz",
   "toolbelt",

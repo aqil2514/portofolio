@@ -20,7 +20,7 @@ export const DAILY_TECH = [
 
 /** Proyek yang disorot besar di Home, dan proyek kecil di bawahnya. */
 export const SPOTLIGHT_SLUG = "retailku";
-export const OTHER_SLUGS = ["financial-app", "toolbelt", "studio-bayangan"];
+export const OTHER_SLUGS = ["financial-app", "toolbelt", "gasingo"];
 
 /** Fitur Retailku yang ditampilkan di sorotan (indeks di array `features`), cukup judul singkatnya. */
 export const SPOTLIGHT_FEATURE_INDEXES = [0, 1, 3, 4];
