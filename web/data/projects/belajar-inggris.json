@@ -204,5 +204,17 @@
     "Web Speech API",
     "IndexedDB"
   ],
-  "title": "Belajar Inggris"
+  "title": "Belajar Inggris",
+  "why": [
+    {
+      "_key": "en",
+      "_type": "internationalizedArrayTextValue",
+      "value": "I built it because my vocabulary is decent, but I still find it hard to put it into sentences when I speak. So I gathered phrases, practice, and corrections in one place."
+    },
+    {
+      "_key": "id",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Saya membuatnya karena kosakata saya lumayan, tapi masih susah merangkainya jadi kalimat saat bicara. Jadi saya mengumpulkan frasa, latihan, dan koreksi di satu tempat."
+    }
+  ]
 }
