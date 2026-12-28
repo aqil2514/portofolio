@@ -1,0 +1,220 @@
+{
+  "categories": [
+    "Frontend",
+    "AI Integration",
+    "Product Engineering"
+  ],
+  "features": [
+    {
+      "_key": "8c1f4a2b9d10",
+      "_type": "feature",
+      "en": "Study calendar: minutes and a daily checklist, studied days circled, and counters for total days, minutes, and the current streak.",
+      "id": "Kalender belajar: menit dan ceklis harian, tanggal yang sudah belajar dilingkari, serta hitungan total hari, menit, dan hari beruntun."
+    },
+    {
+      "_key": "3e7b0d5c6a21",
+      "_type": "feature",
+      "en": "Phrase and vocabulary lists with meanings, example sentences, word class, V1 V2 V3 verb forms, usage notes, and search.",
+      "id": "Daftar frasa dan kosakata berisi arti, contoh kalimat, kelas kata, bentuk kata kerja V1 V2 V3, cara pakai, dan pencarian."
+    },
+    {
+      "_key": "b52a9e07f443",
+      "_type": "feature",
+      "en": "Spaced-repetition flashcards with five boxes: a remembered card moves up and comes back less often, a forgotten one returns to the first box.",
+      "id": "Kartu hafalan dengan ulangan berjarak lima kotak: kartu yang diingat naik kotak dan makin jarang muncul, yang lupa kembali ke kotak pertama."
+    },
+    {
+      "_key": "71d6c3f8a904",
+      "_type": "feature",
+      "en": "Three more drills: five-option word guessing, typing the answer with spelling checked, and listening practice.",
+      "id": "Tiga latihan lain: tebak kata dengan lima pilihan, mengetik jawaban yang ejaannya ikut dinilai, dan latihan dengar."
+    },
+    {
+      "_key": "f09e24b7c1d5",
+      "_type": "feature",
+      "en": "Tap an English word or sentence to hear it, tap again for a slower version.",
+      "id": "Ketuk kata atau kalimat Inggris untuk mendengar pengucapannya, ketuk lagi untuk versi pelan."
+    },
+    {
+      "_key": "2ac8d91e5b76",
+      "_type": "feature",
+      "en": "Sentence correction by Claude: the fixed sentence, its meaning, an explanation in Indonesian, and a more natural alternative.",
+      "id": "Koreksi kalimat oleh Claude: kalimat yang sudah benar, artinya, penjelasan dalam bahasa Indonesia, dan cara lain yang lebih alami."
+    },
+    {
+      "_key": "94b3e6a0d8c2",
+      "_type": "feature",
+      "en": "Learning from songs: the user pastes lyrics, guesses each line's meaning, Claude checks the guess and notes the grammar, and new words can be saved to the vocabulary list. An MP3 from the phone can be played and stays in the browser.",
+      "id": "Belajar dari lagu: pengguna menempel lirik, menebak arti tiap baris, lalu Claude mengoreksi dan memberi catatan grammar; kata baru bisa disimpan ke kosakata. MP3 dari HP bisa diputar dan tetap tersimpan di browser."
+    }
+  ],
+  "fullDesc": [
+    {
+      "_key": "en",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Belajar Inggris is a personal English study page that gathers practice in one place: a study calendar, phrase and vocabulary lists, several memory games, sentence correction, and line-by-line practice with song lyrics. It works on both laptop and phone.\n\nIt is a single web page written with HTML, CSS, and JavaScript that runs as an artifact on claude.ai, using the artifact's built-in storage, speech, and Claude access. I built it with AI assistance (Claude).\n\nThe page is private, so there is no public link. The images here use made-up sample data and an invented song, not my own study notes, and are rendered from the page's code."
+    },
+    {
+      "_key": "id",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Belajar Inggris adalah halaman belajar bahasa Inggris pribadi yang mengumpulkan latihan di satu tempat: kalender belajar, daftar frasa dan kosakata, beberapa permainan hafalan, koreksi kalimat, dan latihan per baris dari lirik lagu. Bisa dipakai di laptop maupun HP.\n\nBentuknya satu halaman web yang ditulis dengan HTML, CSS, dan JavaScript dan berjalan sebagai artifact di claude.ai, memakai penyimpanan, suara, dan akses Claude bawaan artifact. Saya membangunnya dengan bantuan AI (Claude).\n\nHalamannya pribadi, jadi tidak ada tautan publik. Gambar di sini memakai data contoh dan lagu karangan, bukan catatan belajar asli, dan dirender dari kode halamannya."
+    }
+  ],
+  "id": "199e461d-a02a-4548-a888-02ea3bee4f9d",
+  "image": {
+    "imageAlt": "Belajar Inggris study calendar with sample data",
+    "imageSrc": "/images/projects/belajar-inggris.png",
+    "label": "Belajar Inggris"
+  },
+  "liveUrl": null,
+  "screenshots": [
+    {
+      "src": "/images/projects/belajar-inggris/hari.png",
+      "alt": "Today view with minutes and checklist on a phone",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Today on a phone: study minutes and the daily checklist (sample data)."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Hari ini di HP: menit belajar dan ceklis harian (data contoh)."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/belajar-inggris/kartu.png",
+      "alt": "Flashcard showing the English answer",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Spaced-repetition flashcard after revealing the answer."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Kartu hafalan setelah jawabannya dibuka."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/belajar-inggris/tebak.png",
+      "alt": "Word guessing game with a correct answer",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Word guessing: the correct choice and the word's details."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Tebak kata: pilihan yang benar beserta rincian katanya."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/belajar-inggris/koreksi.png",
+      "alt": "Sentence correction result",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Sentence correction (sample answer)."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Koreksi kalimat (jawaban contoh)."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/belajar-inggris/lagu.png",
+      "alt": "Song practice line with feedback",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Learning from a song: one line guessed and checked (invented lyrics)."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Belajar dari lagu: satu baris ditebak lalu dikoreksi (lirik karangan)."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/belajar-inggris/kalender.png",
+      "alt": "Study calendar on a laptop",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Study calendar on a laptop (sample data)."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Kalender belajar di laptop (data contoh)."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/belajar-inggris/kosakata.png",
+      "alt": "Vocabulary list on a laptop",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Vocabulary list with verb forms and example sentences (sample data)."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Daftar kosakata dengan bentuk kata kerja dan contoh kalimat (data contoh)."
+        }
+      ]
+    }
+  ],
+  "shortDesc": [
+    {
+      "_key": "en",
+      "_type": "internationalizedArrayTextValue",
+      "value": "A private English study page: study calendar, phrase and vocabulary lists, spaced-repetition flashcards, listening and typing drills, sentence correction by Claude, and practice with song lyrics. Built with AI assistance."
+    },
+    {
+      "_key": "id",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Halaman belajar bahasa Inggris pribadi: kalender belajar, daftar frasa dan kosakata, kartu hafalan berjarak, latihan dengar dan ketik, koreksi kalimat oleh Claude, dan latihan dari lirik lagu. Dibangun dengan bantuan AI."
+    }
+  ],
+  "sourceCode": null,
+  "status": "live",
+  "subDemos": [],
+  "techStack": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Claude Artifacts",
+    "Web Speech API",
+    "IndexedDB"
+  ],
+  "title": "Belajar Inggris",
+  "why": [
+    {
+      "_key": "en",
+      "_type": "internationalizedArrayTextValue",
+      "value": "I built it because my vocabulary is decent, but I still find it hard to put it into sentences when I speak. So I gathered phrases, practice, and corrections in one place."
+    },
+    {
+      "_key": "id",
+      "_type": "internationalizedArrayTextValue",
+      "value": "Saya membuatnya karena kosakata saya lumayan, tapi masih susah merangkainya jadi kalimat saat bicara. Jadi saya mengumpulkan frasa, latihan, dan koreksi di satu tempat."
+    }
+  ]
+}
