@@ -8,14 +8,20 @@
     {
       "_key": "8c1f4a2b9d10",
       "_type": "feature",
-      "en": "Study calendar: minutes and a daily checklist, studied days circled, and counters for total days, minutes, and the current streak.",
-      "id": "Kalender belajar: menit dan ceklis harian, tanggal yang sudah belajar dilingkari, serta hitungan total hari, menit, dan hari beruntun."
+      "en": "Today view: a one-week strip with the month calendar behind a button, study minutes and a daily checklist that fill in from practice, and counters for total days, minutes, and the current streak.",
+      "id": "Halaman Hari ini: strip satu minggu dengan kalender bulan di balik tombol, menit dan ceklis harian yang terisi sendiri dari latihan, serta hitungan total hari, menit, dan hari beruntun."
     },
     {
       "_key": "3e7b0d5c6a21",
       "_type": "feature",
-      "en": "Phrase and vocabulary lists with meanings, example sentences, word class, V1 V2 V3 verb forms, usage notes, and search.",
-      "id": "Daftar frasa dan kosakata berisi arti, contoh kalimat, kelas kata, bentuk kata kerja V1 V2 V3, cara pakai, dan pencarian."
+      "en": "Vocabulary, phrase, and idiom lists with a detail page per entry: meaning, literal meaning for idioms, example sentences, word class, V1 V2 V3 verb forms, usage notes, and search.",
+      "id": "Daftar kosakata, frasa, dan idiom dengan halaman detail per entri: arti, arti harfiah untuk idiom, contoh kalimat, kelas kata, bentuk kata kerja V1 V2 V3, cara pakai, dan pencarian."
+    },
+    {
+      "_key": "c41d7e2a9b03",
+      "_type": "feature",
+      "en": "Claude can suggest five new words, phrases, or idioms on a chosen theme, and can fill in a new card automatically; nothing is saved without the user's say-so.",
+      "id": "Claude bisa menyarankan lima kata, frasa, atau idiom baru sesuai tema, dan mengisi kartu baru secara otomatis; tidak ada yang tersimpan tanpa persetujuan pengguna."
     },
     {
       "_key": "b52a9e07f443",
@@ -36,33 +42,45 @@
       "id": "Ketuk kata atau kalimat Inggris untuk mendengar pengucapannya, ketuk lagi untuk versi pelan."
     },
     {
+      "_key": "e7a2c95d1f46",
+      "_type": "feature",
+      "en": "Grammar roadmap with six topics: short lessons and ten-question drills, passed at eight correct, with fresh questions from Claude on request.",
+      "id": "Roadmap grammar berisi enam topik: materi singkat dan latihan sepuluh soal, lulus kalau benar delapan, dengan soal baru dari Claude kalau diminta."
+    },
+    {
       "_key": "2ac8d91e5b76",
       "_type": "feature",
-      "en": "Sentence correction by Claude: the fixed sentence, its meaning, an explanation in Indonesian, and a more natural alternative.",
-      "id": "Koreksi kalimat oleh Claude: kalimat yang sudah benar, artinya, penjelasan dalam bahasa Indonesia, dan cara lain yang lebih alami."
+      "en": "Sentence correction by Claude, either for your own sentence or for translating an Indonesian one, plus free-form grammar questions.",
+      "id": "Koreksi kalimat oleh Claude, untuk kalimat buatan sendiri atau terjemahan dari kalimat Indonesia, ditambah tanya jawab bebas soal grammar."
     },
     {
       "_key": "94b3e6a0d8c2",
       "_type": "feature",
       "en": "Learning from songs: the user pastes lyrics, guesses each line's meaning, Claude checks the guess and notes the grammar, and new words can be saved to the vocabulary list. An MP3 from the phone can be played and stays in the browser.",
       "id": "Belajar dari lagu: pengguna menempel lirik, menebak arti tiap baris, lalu Claude mengoreksi dan memberi catatan grammar; kata baru bisa disimpan ke kosakata. MP3 dari HP bisa diputar dan tetap tersimpan di browser."
+    },
+    {
+      "_key": "5b90f3c8a712",
+      "_type": "feature",
+      "en": "Short stories written by Claude where any word can be tapped for its meaning, and a word puzzle built from your own vocabulary.",
+      "id": "Cerita pendek karangan Claude yang tiap katanya bisa diketuk untuk melihat artinya, dan teka-teki susun huruf dari kosakata sendiri."
     }
   ],
   "fullDesc": [
     {
       "_key": "en",
       "_type": "internationalizedArrayTextValue",
-      "value": "Belajar Inggris is a personal English study page that gathers practice in one place: a study calendar, phrase and vocabulary lists, several memory games, sentence correction, and line-by-line practice with song lyrics. It works on both laptop and phone.\n\nIt is a single web page written with HTML, CSS, and JavaScript that runs as an artifact on claude.ai, using the artifact's built-in storage, speech, and Claude access. I built it with AI assistance (Claude).\n\nThe page is private, so there is no public link. The images here use made-up sample data and an invented song, not my own study notes, and are rendered from the page's code."
+      "value": "Belajar Inggris is a personal English study page that gathers practice in one place, under five menus: today's progress, words and phrases, memory drills, grammar, and entertainment (songs, short stories, and a word puzzle). It works on both laptop and phone.\n\nIt is a single web page written with HTML, CSS, and JavaScript that runs as an artifact on claude.ai, using the artifact's built-in storage, speech, and Claude access. I built it with AI assistance (Claude).\n\nThe page is private, so there is no public link. The images here use made-up sample data and an invented song, not my own study notes, and are rendered from the page's code."
     },
     {
       "_key": "id",
       "_type": "internationalizedArrayTextValue",
-      "value": "Belajar Inggris adalah halaman belajar bahasa Inggris pribadi yang mengumpulkan latihan di satu tempat: kalender belajar, daftar frasa dan kosakata, beberapa permainan hafalan, koreksi kalimat, dan latihan per baris dari lirik lagu. Bisa dipakai di laptop maupun HP.\n\nBentuknya satu halaman web yang ditulis dengan HTML, CSS, dan JavaScript dan berjalan sebagai artifact di claude.ai, memakai penyimpanan, suara, dan akses Claude bawaan artifact. Saya membangunnya dengan bantuan AI (Claude).\n\nHalamannya pribadi, jadi tidak ada tautan publik. Gambar di sini memakai data contoh dan lagu karangan, bukan catatan belajar asli, dan dirender dari kode halamannya."
+      "value": "Belajar Inggris adalah halaman belajar bahasa Inggris pribadi yang mengumpulkan latihan di satu tempat, dalam lima menu: progres hari ini, kata dan frasa, latihan hafalan, grammar, dan hiburan (lagu, cerita pendek, dan teka-teki kata). Bisa dipakai di laptop maupun HP.\n\nBentuknya satu halaman web yang ditulis dengan HTML, CSS, dan JavaScript dan berjalan sebagai artifact di claude.ai, memakai penyimpanan, suara, dan akses Claude bawaan artifact. Saya membangunnya dengan bantuan AI (Claude).\n\nHalamannya pribadi, jadi tidak ada tautan publik. Gambar di sini memakai data contoh dan lagu karangan, bukan catatan belajar asli, dan dirender dari kode halamannya."
     }
   ],
   "id": "199e461d-a02a-4548-a888-02ea3bee4f9d",
   "image": {
-    "imageAlt": "Belajar Inggris study calendar with sample data",
+    "imageAlt": "Belajar Inggris on a phone: today view, flashcard, and grammar roadmap (sample data)",
     "imageSrc": "/images/projects/belajar-inggris.png",
     "label": "Belajar Inggris"
   },
@@ -70,17 +88,81 @@
   "screenshots": [
     {
       "src": "/images/projects/belajar-inggris/hari.png",
-      "alt": "Today view with minutes and checklist on a phone",
+      "alt": "Today view with week strip, minutes and checklist on a phone",
       "caption": [
         {
           "_key": "en",
           "_type": "internationalizedArrayTextValue",
-          "value": "Today on a phone: study minutes and the daily checklist (sample data)."
+          "value": "Today on a phone: the week strip, study minutes, and daily checklist (sample data)."
         },
         {
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
-          "value": "Hari ini di HP: menit belajar dan ceklis harian (data contoh)."
+          "value": "Hari ini di HP: strip satu minggu, menit belajar, dan ceklis harian (data contoh)."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/belajar-inggris/kalender.png",
+      "alt": "Month calendar opened on a laptop",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Month calendar opened on a laptop (sample data)."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Kalender bulan yang dibuka di laptop (data contoh)."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/belajar-inggris/kosakata.png",
+      "alt": "Vocabulary list on a laptop",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Vocabulary list on a laptop (sample data)."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Daftar kosakata di laptop (data contoh)."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/belajar-inggris/detail.png",
+      "alt": "Detail page of an idiom",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Idiom detail page: literal meaning, examples, and usage (sample data)."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Halaman detail idiom: arti harfiah, contoh, dan cara pakai (data contoh)."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/belajar-inggris/saran.png",
+      "alt": "Five suggested new words with checkboxes",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "New word suggestions, saved only when ticked (sample answer)."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Saran kata baru, disimpan hanya yang dicentang (jawaban contoh)."
         }
       ]
     },
@@ -117,18 +199,66 @@
       ]
     },
     {
-      "src": "/images/projects/belajar-inggris/koreksi.png",
-      "alt": "Sentence correction result",
+      "src": "/images/projects/belajar-inggris/roadmap.png",
+      "alt": "Grammar roadmap with six topics and best scores",
       "caption": [
         {
           "_key": "en",
           "_type": "internationalizedArrayTextValue",
-          "value": "Sentence correction (sample answer)."
+          "value": "Grammar roadmap: six topics with the best score for each (sample data)."
         },
         {
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
-          "value": "Koreksi kalimat (jawaban contoh)."
+          "value": "Roadmap grammar: enam topik dengan nilai terbaik masing-masing (data contoh)."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/belajar-inggris/koreksi.png",
+      "alt": "Translation practice with a corrected sentence",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Translate mode: an Indonesian sentence, the attempt, and the correction (sample answer)."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Mode terjemahkan: kalimat Indonesia, jawaban, dan koreksinya (jawaban contoh)."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/belajar-inggris/cerita.png",
+      "alt": "Short story with a tapped word",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Short story: tap a word or show a sentence's meaning (sample story)."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Cerita pendek: ketuk kata atau tampilkan arti kalimat (cerita contoh)."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/belajar-inggris/teka.png",
+      "alt": "Word puzzle with letter tiles",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Word puzzle: arrange the letters from the meaning (sample data)."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Teka-teki kata: susun huruf dari petunjuk arti (data contoh)."
         }
       ]
     },
@@ -147,50 +277,18 @@
           "value": "Belajar dari lagu: satu baris ditebak lalu dikoreksi (lirik karangan)."
         }
       ]
-    },
-    {
-      "src": "/images/projects/belajar-inggris/kalender.png",
-      "alt": "Study calendar on a laptop",
-      "caption": [
-        {
-          "_key": "en",
-          "_type": "internationalizedArrayTextValue",
-          "value": "Study calendar on a laptop (sample data)."
-        },
-        {
-          "_key": "id",
-          "_type": "internationalizedArrayTextValue",
-          "value": "Kalender belajar di laptop (data contoh)."
-        }
-      ]
-    },
-    {
-      "src": "/images/projects/belajar-inggris/kosakata.png",
-      "alt": "Vocabulary list on a laptop",
-      "caption": [
-        {
-          "_key": "en",
-          "_type": "internationalizedArrayTextValue",
-          "value": "Vocabulary list with verb forms and example sentences (sample data)."
-        },
-        {
-          "_key": "id",
-          "_type": "internationalizedArrayTextValue",
-          "value": "Daftar kosakata dengan bentuk kata kerja dan contoh kalimat (data contoh)."
-        }
-      ]
     }
   ],
   "shortDesc": [
     {
       "_key": "en",
       "_type": "internationalizedArrayTextValue",
-      "value": "A private English study page: study calendar, phrase and vocabulary lists, spaced-repetition flashcards, listening and typing drills, sentence correction by Claude, and practice with song lyrics. Built with AI assistance."
+      "value": "A private English study page: study calendar, vocabulary and idiom lists, spaced-repetition flashcards, grammar roadmap, sentence correction by Claude, and light practice with songs, stories, and word puzzles. Built with AI assistance."
     },
     {
       "_key": "id",
       "_type": "internationalizedArrayTextValue",
-      "value": "Halaman belajar bahasa Inggris pribadi: kalender belajar, daftar frasa dan kosakata, kartu hafalan berjarak, latihan dengar dan ketik, koreksi kalimat oleh Claude, dan latihan dari lirik lagu. Dibangun dengan bantuan AI."
+      "value": "Halaman belajar bahasa Inggris pribadi: kalender belajar, daftar kosakata dan idiom, kartu hafalan berjarak, roadmap grammar, koreksi kalimat oleh Claude, dan latihan santai lewat lagu, cerita, dan teka-teki. Dibangun dengan bantuan AI."
     }
   ],
   "sourceCode": null,
