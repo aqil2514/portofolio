@@ -7,8 +7,8 @@
     {
       "_key": "a7c2e9f4b1d3",
       "_type": "feature",
-      "en": "14 original browser games across genres, including traditional games (Congklak, Suit Jawa, Adu Layangan, Ludo, Snakes and Ladders), Warung Tycoon (simulation), Arus Rakus (arcade), and Bayang Nusa (story-driven ninja RPG), with room to add more.",
-      "id": "14 game browser orisinal lintas genre, di antaranya permainan tradisional (Congklak, Suit Jawa, Adu Layangan, Ludo, Ular Tangga), Warung Tycoon (simulasi), Arus Rakus (arcade), dan Bayang Nusa (RPG ninja bercerita), dan masih bisa bertambah."
+      "en": "Original browser games across genres, including traditional games (Congklak, Suit Jawa, Adu Layangan), board games (Ludo, Snakes and Ladders), puzzles (Air Subak), tower defense (Benteng Bulan), 3D farming (Kebun Embun), simulation (Warung Tycoon), action (Serbu Sawah), strategy (Koloni Semut), and Bayang Nusa (a story-driven ninja RPG), and the collection keeps growing.",
+      "id": "Game browser orisinal lintas genre, di antaranya permainan tradisional (Congklak, Suit Jawa, Adu Layangan), permainan papan (Ludo, Ular Tangga), teka-teki (Air Subak), tower defense (Benteng Bulan), bertani 3D (Kebun Embun), simulasi (Warung Tycoon), aksi (Serbu Sawah), strategi (Koloni Semut), dan Bayang Nusa (RPG ninja bercerita), dan koleksinya terus bertambah."
     },
     {
       "_key": "b3d8f1a6c5e2",
@@ -51,12 +51,12 @@
     {
       "_key": "en",
       "_type": "internationalizedArrayTextValue",
-      "value": "Gasingo is a free browser game portal with a Nusantara (Indonesian archipelago) flavor. Visitors play original games directly in the browser with nothing to download, from traditional games such as Congklak, Suit Jawa, and Adu Layangan to a ninja RPG, and more may be added over time.\n\nThe site is built with Next.js (App Router), TypeScript, and Tailwind CSS. Game progress is stored in the player's browser, and Supabase powers accounts, cloud saves, and playing against friends. Most games are plain HTML/CSS/JS loaded through an iframe, so each one stays independent; larger games are React components loaded only on their own page.\n\nThe largest game is Bayang Nusa, a turn-based ninja RPG set in the Indonesian archipelago with 4 acts, 21 missions, and 4 bosses. Its rules engine is separated from the UI and tested, its character sprites are rendered with Blender, and its music and effects are synthesized in the browser."
+      "value": "Gasingo is a free browser game portal with a Nusantara (Indonesian archipelago) flavor. Visitors play original games directly in the browser with nothing to download, from traditional games such as Congklak, Suit Jawa, and Adu Layangan, to puzzles, tower defense, 3D farming, and a ninja RPG, and the collection keeps growing.\n\nThe site is built with Next.js (App Router), TypeScript, and Tailwind CSS. Game progress is stored in the player's browser, and Supabase powers accounts, cloud saves, and playing against friends. Many games are self-contained HTML, CSS, and JavaScript (Canvas, SVG, or Three.js) loaded through an iframe, so each one stays independent; others, such as Bayang Nusa, are React components loaded only on their own page.\n\nThe largest game is Bayang Nusa, a turn-based ninja RPG set in the Indonesian archipelago with 4 acts, 21 missions, and 4 bosses. Its rules engine is separated from the UI and tested, its character sprites are rendered with Blender, and its music and effects are synthesized in the browser."
     },
     {
       "_key": "id",
       "_type": "internationalizedArrayTextValue",
-      "value": "Gasingo adalah portal game browser gratis bernuansa Nusantara. Pengunjung bisa langsung memainkan game orisinal di browser tanpa mengunduh apa pun, mulai dari permainan tradisional seperti Congklak, Suit Jawa, dan Adu Layangan sampai RPG ninja, dan koleksinya masih bisa bertambah.\n\nSitus ini dibangun dengan Next.js (App Router), TypeScript, dan Tailwind CSS. Kemajuan permainan tersimpan di browser pemain, dan Supabase dipakai untuk akun, simpanan cloud, serta main bareng teman. Sebagian besar game memakai HTML/CSS/JS murni yang dimuat lewat iframe sehingga masing-masing berdiri sendiri; game yang lebih besar berupa komponen React yang hanya dimuat di halamannya.\n\nGame terbesarnya adalah Bayang Nusa, RPG ninja Nusantara bergiliran dengan 4 babak, 21 misi, dan 4 bos. Mesin aturannya dipisah dari tampilan dan diuji, sprite karakternya dirender dengan Blender, dan musik serta efeknya disintesis di browser."
+      "value": "Gasingo adalah portal game browser gratis bernuansa Nusantara. Pengunjung bisa langsung memainkan game orisinal di browser tanpa mengunduh apa pun, mulai dari permainan tradisional seperti Congklak, Suit Jawa, dan Adu Layangan, teka-teki, tower defense, dan bertani 3D sampai RPG ninja, dan koleksinya terus bertambah.\n\nSitus ini dibangun dengan Next.js (App Router), TypeScript, dan Tailwind CSS. Kemajuan permainan tersimpan di browser pemain, dan Supabase dipakai untuk akun, simpanan cloud, serta main bareng teman. Banyak game dibuat mandiri dengan HTML, CSS, dan JavaScript (Canvas, SVG, atau Three.js) lalu dimuat lewat iframe sehingga masing-masing berdiri sendiri; yang lain, seperti Bayang Nusa, berupa komponen React yang hanya dimuat di halamannya.\n\nGame terbesarnya adalah Bayang Nusa, RPG ninja Nusantara bergiliran dengan 4 babak, 21 misi, dan 4 bos. Mesin aturannya dipisah dari tampilan dan diuji, sprite karakternya dirender dengan Blender, dan musik serta efeknya disintesis di browser."
     }
   ],
   "id": "8c1f4a7e-3b92-4d6a-9e51-2f7b0c4d8a13",
@@ -66,6 +66,88 @@
     "label": "Gasingo"
   },
   "liveUrl": "https://gasingo.vercel.app",
+  "screenshots": [
+    {
+      "src": "/images/projects/gasingo/bayang-nusa.jpg",
+      "alt": "Turn-based battle in Bayang Nusa with a fireball in flight",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Bayang Nusa: a turn-based fight against a bandit as the fireball technique flies across."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Bayang Nusa: pertarungan bergiliran melawan Perampok Caping, saat jurus Bola Api meluncur."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/gasingo/benteng-bulan.jpg",
+      "alt": "Tower defense level in Benteng Bulan with a laser tower firing at enemies",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Benteng Bulan: tower defense on the Moon, with a laser tower holding off an enemy wave."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Benteng Bulan: tower defense di Bulan, dengan menara laser menahan gelombang musuh."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/gasingo/air-subak.jpg",
+      "alt": "Pipe rotation puzzle in Air Subak",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Air Subak: a puzzle where you rotate water channels until every rice field is irrigated."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Air Subak: teka-teki memutar saluran air sampai semua sawah terairi."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/gasingo/ludo.jpg",
+      "alt": "Ludo match against three computer players",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Ludo: a match against three computer players, or online with friends."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Ludo: main melawan tiga lawan komputer, atau bareng teman secara online."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/gasingo/kebun-embun.jpg",
+      "alt": "3D farm in Kebun Embun with a house, crops, and a seed cart",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Kebun Embun: relaxed farming in a 3D world, from planting to selling the harvest."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Kebun Embun: bertani santai di dunia 3D, dari menanam sampai menjual panen."
+        }
+      ]
+    }
+  ],
   "shortDesc": [
     {
       "_key": "en",
@@ -88,6 +170,7 @@
     "Tailwind CSS",
     "JavaScript",
     "HTML Canvas",
+    "Three.js",
     "Web Audio API",
     "Blender",
     "Supabase",
