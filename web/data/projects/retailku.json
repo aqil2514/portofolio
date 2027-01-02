@@ -112,26 +112,44 @@
     {
       "_key": "e7f1a2b3c4d6",
       "_type": "feature",
-      "en": "Desktop and Android cashier app (Tauri 2 + React + Rust) on the same API, with a receipt-style design, quick-print buttons, payment, cash opname, cash & funds, goods receiving, and stock correction. Released: Android, Windows, and Linux builds can be downloaded from retailku.com.",
-      "id": "Aplikasi kasir desktop dan Android (Tauri 2 + React + Rust) di atas API yang sama, dengan desain gaya nota, tombol cepat jasa cetak, pembayaran, cash opname, kas & dana, penerimaan barang, dan koreksi stok. Sudah rilis: versi Android, Windows, dan Linux bisa diunduh dari retailku.com."
+      "en": "Desktop and Android cashier app (Tauri 2 + React + Rust) on the same API, with a receipt-style design, quick-print buttons, payment, cash opname, cash & funds, goods receiving, stock correction, product bundles, and posting pending recurring investments in one go. Released: Android, Windows, and Linux builds can be downloaded from retailku.com.",
+      "id": "Aplikasi kasir desktop dan Android (Tauri 2 + React + Rust) di atas API yang sama, dengan desain gaya nota, tombol cepat jasa cetak, pembayaran, cash opname, kas & dana, penerimaan barang, koreksi stok, paket produk, dan posting investasi rutin yang tertunda sekaligus. Sudah rilis: versi Android, Windows, dan Linux bisa diunduh dari retailku.com."
     },
     {
       "_key": "f8a2b3c4d5e8",
       "_type": "feature",
-      "en": "Landing page retailku.com in a \"Nota Warung\" style (receipt, price-tag pricing, four-step flow) with a blog and free calculators: margin & COGS simulator, production COGS simulator, and cash opname calculator.",
-      "id": "Landing page retailku.com bergaya \"Nota Warung\" (struk, harga model label gantung, alur empat langkah) dengan blog dan alat hitung gratis: simulator HPP & margin, simulator HPP produksi, dan kalkulator cash opname."
+      "en": "Landing page retailku.com in a \"Nota Warung\" style (receipt, price-tag pricing, four-step flow) with a blog and free calculators: margin & COGS simulator, production COGS simulator, cash opname calculator, and print and photocopy price per sheet. Its images are served through Cloudflare.",
+      "id": "Landing page retailku.com bergaya \"Nota Warung\" (struk, harga model label gantung, alur empat langkah) dengan blog dan alat hitung gratis: simulator HPP & margin, simulator HPP produksi, kalkulator cash opname, dan hitung harga fotocopy dan print per lembar. Gambarnya disajikan lewat Cloudflare."
+    },
+    {
+      "_key": "a9b8c7d6e5f1",
+      "_type": "feature",
+      "en": "Product bundles - several products sold as one item, with bundle stock calculated from its components.",
+      "id": "Paket produk - beberapa barang dijual sebagai satu kesatuan, dengan stok paket dihitung dari komponennya."
+    },
+    {
+      "_key": "a9b8c7d6e5f2",
+      "_type": "feature",
+      "en": "Tabbed product form - product data, price and units, and fixed assets linked right when a product is added, so their depreciation is shared to it.",
+      "id": "Form produk bertab - data produk, harga dan satuan, serta aset tetap yang bisa ditautkan saat menambah produk, sehingga penyusutannya dibebankan ke produk itu."
+    },
+    {
+      "_key": "a9b8c7d6e5f3",
+      "_type": "feature",
+      "en": "Store data download - one Excel file with products, customers, suppliers, sales, purchases, stock, and journals, which can also be used to import master data and current stock into a store.",
+      "id": "Unduh data toko - satu file Excel berisi produk, pelanggan, supplier, penjualan, pembelian, stok, dan jurnal, yang juga bisa dipakai untuk mengimpor data master beserta stok saat ini ke sebuah toko."
     }
   ],
   "fullDesc": [
     {
       "_key": "en",
       "_type": "internationalizedArrayTextValue",
-      "value": "A commercial SaaS product built as a multitenant retail management platform and mini ERP for small to mid-size retail businesses. Subscription-based, with each store running in an isolated tenant context. The system covers the full operational cycle - from product and supplier management, purchase orders, stock receiving, manufacturing, and sales with cashier shifts, all the way to automatic accounting journals, financial reports, cashflow tracking, and an operational dashboard. Additional modules include fixed assets, investment management, period closing, equity reporting, stock reports, multi-tab sales analytics, and a built-in MCP server for AI-powered data queries. New stores get a 30-day free trial, then pay per store per month."
+      "value": "A commercial SaaS product built as a multitenant retail management platform and mini ERP for small to mid-size retail businesses. Subscription-based, with each store running in an isolated tenant context. The system covers the full operational cycle - from product and supplier management, purchase orders, stock receiving, manufacturing, and sales with cashier shifts, all the way to automatic accounting journals, financial reports, cashflow tracking, and an operational dashboard. Additional modules include fixed assets, investment management, product bundles, store data download to Excel, period closing, equity reporting, stock reports, multi-tab sales analytics, and a built-in MCP server for AI-powered data queries. New stores get a 30-day free trial, then pay per store per month."
     },
     {
       "_key": "id",
       "_type": "internationalizedArrayTextValue",
-      "value": "Produk SaaS komersial berupa platform manajemen retail multitenant yang dirancang sebagai mini ERP untuk bisnis retail kecil hingga menengah. Berbasis langganan (subscription), dengan setiap toko berjalan dalam konteks tenant yang terisolasi. Sistem ini mencakup siklus operasional penuh - dari pengelolaan produk dan supplier, purchase order, penerimaan barang, produksi, dan penjualan dengan shift kasir, hingga jurnal akuntansi otomatis, laporan keuangan, pemantauan cashflow, dan dashboard operasional. Modul tambahan mencakup aset tetap, manajemen investasi, penutupan periode, laporan perubahan modal, laporan stok, analitik penjualan multi-tab, dan MCP server built-in untuk query data via AI. Toko baru mendapat masa coba gratis 30 hari, lalu membayar per toko per bulan."
+      "value": "Produk SaaS komersial berupa platform manajemen retail multitenant yang dirancang sebagai mini ERP untuk bisnis retail kecil hingga menengah. Berbasis langganan (subscription), dengan setiap toko berjalan dalam konteks tenant yang terisolasi. Sistem ini mencakup siklus operasional penuh - dari pengelolaan produk dan supplier, purchase order, penerimaan barang, produksi, dan penjualan dengan shift kasir, hingga jurnal akuntansi otomatis, laporan keuangan, pemantauan cashflow, dan dashboard operasional. Modul tambahan mencakup aset tetap, manajemen investasi, paket produk, unduh data toko ke Excel, penutupan periode, laporan perubahan modal, laporan stok, analitik penjualan multi-tab, dan MCP server built-in untuk query data via AI. Toko baru mendapat masa coba gratis 30 hari, lalu membayar per toko per bulan."
     }
   ],
   "id": "3f7a1c2e-8b4d-4e9f-a6c5-2d1e0f3b7a9c",
@@ -175,34 +193,66 @@
       ]
     },
     {
-      "src": "/images/projects/retailku/real-web-dashboard.png",
-      "alt": "Retailku web dashboard of a real store",
+      "src": "/images/projects/retailku/web-laporan-penjualan.png",
+      "alt": "Retailku web sales report in the demo store",
       "caption": [
         {
           "_key": "en",
           "_type": "internationalizedArrayTextValue",
-          "value": "Web dashboard of a real store: today's revenue, monthly profit, cash and a 14-day revenue trend. Business figures are blurred."
+          "value": "The current web app: sales report with net revenue, gross margin and COGS. Demo account data."
         },
         {
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
-          "value": "Dashboard web toko asli: omzet hari ini, laba bulan ini, total kas, dan tren omzet 14 hari. Angka bisnis disamarkan."
+          "value": "Tampilan web terbaru: laporan penjualan berisi omzet neto, margin kotor, dan HPP. Data akun demo."
         }
       ]
     },
     {
-      "src": "/images/projects/retailku/real-web-laporan-penjualan.png",
-      "alt": "Retailku sales report of a real store",
+      "src": "/images/projects/retailku/web-dashboard.png",
+      "alt": "Retailku web dashboard in the demo store",
       "caption": [
         {
           "_key": "en",
           "_type": "internationalizedArrayTextValue",
-          "value": "Monthly sales report of a real store: net and gross revenue, gross margin and COGS. Business figures are blurred."
+          "value": "Web dashboard: quick actions, revenue, cash, restock alerts and recent transactions. Demo account data."
         },
         {
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
-          "value": "Laporan penjualan bulanan toko asli: omzet neto dan bruto, margin kotor, dan HPP. Angka bisnis disamarkan."
+          "value": "Dashboard web: aksi cepat, omzet, kas, peringatan restock, dan transaksi terakhir. Data akun demo."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/web-form-produk.png",
+      "alt": "Retailku tabbed add-product form, asset tab",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Tabbed product form: linking a fixed asset while adding a product. Demo account."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Form produk bertab: menautkan aset tetap saat menambah produk. Akun demo."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/web-data-toko.png",
+      "alt": "Retailku store data download and import page",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Data page: download the store data as Excel and import master data from that file. Demo account."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Halaman Data: unduh data toko ke Excel dan impor data master dari file itu. Akun demo."
         }
       ]
     },
@@ -245,12 +295,12 @@
         {
           "_key": "en",
           "_type": "internationalizedArrayTextValue",
-          "value": "Desktop cashier (Tauri app): quick-print buttons, best-selling items grid, and a live receipt."
+          "value": "Desktop cashier (Tauri app): quick-print buttons, best-selling items grid, and a live receipt. Sample data."
         },
         {
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
-          "value": "Kasir desktop (aplikasi Tauri): tombol cepat jasa cetak, grid barang paling laku, dan nota yang langsung terisi."
+          "value": "Kasir desktop (aplikasi Tauri): tombol cepat jasa cetak, grid barang paling laku, dan nota yang langsung terisi. Data contoh."
         }
       ]
     },
@@ -261,12 +311,44 @@
         {
           "_key": "en",
           "_type": "internationalizedArrayTextValue",
-          "value": "Payment dialog: cash, bank transfer, QRIS, or credit, with tap-to-add banknotes and change breakdown."
+          "value": "Payment dialog: cash, bank transfer, QRIS, or credit, with tap-to-add banknotes and change breakdown. Sample data."
         },
         {
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
-          "value": "Dialog pembayaran: kas tunai, transfer bank, QRIS, atau piutang, dengan ketuk uang kertas dan rincian kembalian."
+          "value": "Dialog pembayaran: kas tunai, transfer bank, QRIS, atau piutang, dengan ketuk uang kertas dan rincian kembalian. Data contoh."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/pos-desktop-paket-nota.png",
+      "alt": "Retailku POS desktop - selling a bundle",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Selling a bundle: it sits among the products and the receipt lists what is inside. Sample data."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Menjual paket: paket ada di antara barang, dan nota menampilkan isinya. Data contoh."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/pos-desktop-paket.png",
+      "alt": "Retailku POS desktop - product bundles",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Bundle tab in the desktop app: components, virtual stock and bundle price. Sample data."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Tab Paket di aplikasi desktop: komponen, stok virtual, dan harga paket. Data contoh."
         }
       ]
     },
@@ -277,12 +359,12 @@
         {
           "_key": "en",
           "_type": "internationalizedArrayTextValue",
-          "value": "Cash opname: count by denomination, set aside third-party money, and see the difference against the system."
+          "value": "Cash opname: count by denomination, set aside third-party money, and see the difference against the system. Sample data."
         },
         {
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
-          "value": "Cash opname: hitung per pecahan, pisahkan dana pihak ketiga, dan lihat selisih dengan saldo sistem."
+          "value": "Cash opname: hitung per pecahan, pisahkan dana pihak ketiga, dan lihat selisih dengan saldo sistem. Data contoh."
         }
       ]
     },
@@ -293,12 +375,12 @@
         {
           "_key": "en",
           "_type": "internationalizedArrayTextValue",
-          "value": "Cash & funds: account balances, internal transfers, and a daily recurring investment tracker."
+          "value": "Cash & funds: account balances, internal transfers, and a daily recurring investment tracker. Sample data."
         },
         {
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
-          "value": "Kas & dana: saldo tiap akun, transfer antar akun, dan pelacak investasi rutin harian."
+          "value": "Kas & dana: saldo tiap akun, transfer antar akun, dan pelacak investasi rutin harian. Data contoh."
         }
       ]
     },
@@ -309,12 +391,12 @@
         {
           "_key": "en",
           "_type": "internationalizedArrayTextValue",
-          "value": "Goods receiving from a purchase order, with unit conversion and partial receipts."
+          "value": "Goods receiving from a purchase order, with unit conversion and partial receipts. Sample data."
         },
         {
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
-          "value": "Penerimaan barang dari purchase order, dengan konversi satuan dan penerimaan sebagian."
+          "value": "Penerimaan barang dari purchase order, dengan konversi satuan dan penerimaan sebagian. Data contoh."
         }
       ]
     },
@@ -325,12 +407,12 @@
         {
           "_key": "en",
           "_type": "internationalizedArrayTextValue",
-          "value": "Products: stock status filters and a stock correction panel with reasons and stock history."
+          "value": "Products: stock status filters and a stock correction panel with reasons and stock history. Sample data."
         },
         {
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
-          "value": "Produk: filter status stok dan panel koreksi stok dengan alasan serta riwayat stok."
+          "value": "Produk: filter status stok dan panel koreksi stok dengan alasan serta riwayat stok. Data contoh."
         }
       ]
     },
@@ -341,12 +423,12 @@
         {
           "_key": "en",
           "_type": "internationalizedArrayTextValue",
-          "value": "Android version: cashier list, receipt sheet, and payment."
+          "value": "Android version: cashier list, receipt sheet, and payment. Sample data."
         },
         {
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
-          "value": "Versi Android: daftar kasir, nota, dan pembayaran."
+          "value": "Versi Android: daftar kasir, nota, dan pembayaran. Data contoh."
         }
       ]
     },
@@ -357,12 +439,12 @@
         {
           "_key": "en",
           "_type": "internationalizedArrayTextValue",
-          "value": "Android version: cash opname, fund transfer, and recurring investment."
+          "value": "Android version: cash opname, fund transfer, and recurring investment. Sample data."
         },
         {
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
-          "value": "Versi Android: cash opname, transfer dana, dan investasi rutin."
+          "value": "Versi Android: cash opname, transfer dana, dan investasi rutin. Data contoh."
         }
       ]
     },
@@ -373,28 +455,60 @@
         {
           "_key": "en",
           "_type": "internationalizedArrayTextValue",
-          "value": "Android version: goods receiving, product stock, and stock correction."
+          "value": "Android version: goods receiving, product stock, and stock correction. Sample data."
         },
         {
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
-          "value": "Versi Android: penerimaan barang, stok produk, dan koreksi stok."
+          "value": "Versi Android: penerimaan barang, stok produk, dan koreksi stok. Data contoh."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/pos-hp-paket.png",
+      "alt": "Retailku POS Android - product bundles",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Android version: bundle list, adding a bundle, and a bundle on the receipt. Sample data."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Versi Android: daftar paket, tambah paket, dan paket di nota. Data contoh."
         }
       ]
     },
     {
       "src": "/images/projects/retailku/landing-hp.png",
-      "alt": "Retailku landing page on a phone - hero, four-step flow, pricing",
+      "alt": "Retailku landing page on a phone - hero, pricing, app downloads",
       "caption": [
         {
           "_key": "en",
           "_type": "internationalizedArrayTextValue",
-          "value": "Landing page on a phone: receipt-style hero, the four-step flow, and price-tag pricing."
+          "value": "Landing page on a phone: receipt-style hero, price-tag pricing, and app downloads."
         },
         {
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
-          "value": "Landing page di HP: hero bergaya struk, alur empat langkah, dan harga model label gantung."
+          "value": "Landing page di HP: hero bergaya struk, harga model label gantung, dan unduhan aplikasi."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/retailku/web-harga-cetak.png",
+      "alt": "Print and photocopy price calculator on retailku.com",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Free calculator on retailku.com: real cost and profit per printed or photocopied sheet. The numbers are examples."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Alat gratis di retailku.com: modal asli dan untung per lembar fotocopy atau print. Angkanya contoh."
         }
       ]
     }
