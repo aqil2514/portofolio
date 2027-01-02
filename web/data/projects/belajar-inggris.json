@@ -18,6 +18,12 @@
       "id": "Daftar kosakata, frasa, dan idiom dengan halaman detail per entri: arti, arti harfiah untuk idiom, contoh kalimat, kelas kata, bentuk kata kerja V1 V2 V3, cara pakai, dan pencarian."
     },
     {
+      "_key": "a93d1e6f0b27",
+      "_type": "feature",
+      "en": "A dictionary that checks your own vocabulary first, then asks Claude, keeps recent searches, and saves a word to the list in one tap.",
+      "id": "Kamus yang mencari di kosakata sendiri dulu, baru bertanya ke Claude, mengingat pencarian terakhir, dan menyimpan kata ke daftar dengan sekali ketuk."
+    },
+    {
       "_key": "c41d7e2a9b03",
       "_type": "feature",
       "en": "Claude can suggest five new words, phrases, or idioms on a chosen theme, and can fill in a new card automatically; nothing is saved without the user's say-so.",
@@ -36,16 +42,22 @@
       "id": "Tiga latihan lain: tebak kata dengan lima pilihan, mengetik jawaban yang ejaannya ikut dinilai, dan latihan dengar."
     },
     {
+      "_key": "6c28f4a9d135",
+      "_type": "feature",
+      "en": "Sentence building: write with one to three random or hand-picked words, get it checked by Claude, then ask follow-up questions about the correction.",
+      "id": "Buat kalimat: tulis memakai satu sampai tiga kata acak atau pilihan sendiri, dikoreksi Claude, lalu tanya lebih lanjut soal koreksinya."
+    },
+    {
       "_key": "f09e24b7c1d5",
       "_type": "feature",
-      "en": "Tap an English word or sentence to hear it, tap again for a slower version.",
-      "id": "Ketuk kata atau kalimat Inggris untuk mendengar pengucapannya, ketuk lagi untuk versi pelan."
+      "en": "Tap an English word or sentence to hear it, tap again for a slower version, and pick the voice you like.",
+      "id": "Ketuk kata atau kalimat Inggris untuk mendengar pengucapannya, ketuk lagi untuk versi pelan, dan suaranya bisa dipilih."
     },
     {
       "_key": "e7a2c95d1f46",
       "_type": "feature",
-      "en": "Grammar roadmap with six topics: short lessons and ten-question drills, passed at eight correct, with fresh questions from Claude on request.",
-      "id": "Roadmap grammar berisi enam topik: materi singkat dan latihan sepuluh soal, lulus kalau benar delapan, dengan soal baru dari Claude kalau diminta."
+      "en": "Grammar roadmap in stages from basic to intermediate: each topic has an explanation, examples with the reason why, and a ten-question drill passed at eight correct, with fresh questions from Claude on request.",
+      "id": "Roadmap grammar bertahap dari dasar sampai menengah: tiap topik punya penjelasan, contoh beserta alasannya, dan latihan sepuluh soal yang lulus kalau benar delapan, dengan soal baru dari Claude kalau diminta."
     },
     {
       "_key": "2ac8d91e5b76",
@@ -62,20 +74,26 @@
     {
       "_key": "5b90f3c8a712",
       "_type": "feature",
-      "en": "Short stories written by Claude where any word can be tapped for its meaning, and a word puzzle built from your own vocabulary.",
-      "id": "Cerita pendek karangan Claude yang tiap katanya bisa diketuk untuk melihat artinya, dan teka-teki susun huruf dari kosakata sendiri."
+      "en": "Short stories written by Claude, read line by line or as a full narration, where any word can be tapped for its meaning, and a word puzzle built from your own vocabulary.",
+      "id": "Cerita pendek karangan Claude, dibaca per kalimat atau sebagai narasi penuh, yang tiap katanya bisa diketuk untuk melihat artinya, dan teka-teki susun huruf dari kosakata sendiri."
+    },
+    {
+      "_key": "d07b5c3e8a94",
+      "_type": "feature",
+      "en": "The study data is copied one way to Supabase through a Claude connector, sending only what changed, while the page keeps working from the artifact's own database.",
+      "id": "Data belajar disalin satu arah ke Supabase lewat connector Claude, hanya yang berubah yang dikirim, sementara halamannya tetap memakai database artifact."
     }
   ],
   "fullDesc": [
     {
       "_key": "en",
       "_type": "internationalizedArrayTextValue",
-      "value": "Belajar Inggris is a personal English study page that gathers practice in one place, under five menus: today's progress, words and phrases, memory drills, grammar, and entertainment (songs, short stories, and a word puzzle). It works on both laptop and phone.\n\nIt is a single web page written with HTML, CSS, and JavaScript that runs as an artifact on claude.ai, using the artifact's built-in storage, speech, and Claude access. I built it with AI assistance (Claude).\n\nThe page is private, so there is no public link. The images here use made-up sample data and an invented song, not my own study notes, and are rendered from the page's code."
+      "value": "Belajar Inggris is a personal English study page that gathers practice in one place, under five menus: today's progress; words, phrases, and a dictionary; memory and sentence-building drills; grammar; and entertainment (songs, short stories, and a word puzzle). It works on both laptop and phone.\n\nIt is a single web page written with HTML, CSS, and JavaScript that runs as an artifact on claude.ai, using the artifact's built-in database, speech, and Claude access, with a one-way copy of the study data to Supabase. I built it with AI assistance (Claude).\n\nThe page is private, so there is no public link. The images here use made-up sample data and an invented song, not my own study notes, and are rendered from the page's code."
     },
     {
       "_key": "id",
       "_type": "internationalizedArrayTextValue",
-      "value": "Belajar Inggris adalah halaman belajar bahasa Inggris pribadi yang mengumpulkan latihan di satu tempat, dalam lima menu: progres hari ini, kata dan frasa, latihan hafalan, grammar, dan hiburan (lagu, cerita pendek, dan teka-teki kata). Bisa dipakai di laptop maupun HP.\n\nBentuknya satu halaman web yang ditulis dengan HTML, CSS, dan JavaScript dan berjalan sebagai artifact di claude.ai, memakai penyimpanan, suara, dan akses Claude bawaan artifact. Saya membangunnya dengan bantuan AI (Claude).\n\nHalamannya pribadi, jadi tidak ada tautan publik. Gambar di sini memakai data contoh dan lagu karangan, bukan catatan belajar asli, dan dirender dari kode halamannya."
+      "value": "Belajar Inggris adalah halaman belajar bahasa Inggris pribadi yang mengumpulkan latihan di satu tempat, dalam lima menu: progres hari ini; kata, frasa, dan kamus; latihan hafalan dan buat kalimat; grammar; serta hiburan (lagu, cerita pendek, dan teka-teki kata). Bisa dipakai di laptop maupun HP.\n\nBentuknya satu halaman web yang ditulis dengan HTML, CSS, dan JavaScript dan berjalan sebagai artifact di claude.ai, memakai database, suara, dan akses Claude bawaan artifact, dengan salinan satu arah data belajar ke Supabase. Saya membangunnya dengan bantuan AI (Claude).\n\nHalamannya pribadi, jadi tidak ada tautan publik. Gambar di sini memakai data contoh dan lagu karangan, bukan catatan belajar asli, dan dirender dari kode halamannya."
     }
   ],
   "id": "199e461d-a02a-4548-a888-02ea3bee4f9d",
@@ -151,6 +169,22 @@
       ]
     },
     {
+      "src": "/images/projects/belajar-inggris/kamus.png",
+      "alt": "Dictionary result for one word",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Dictionary: meaning, usage, and examples, ready to save (sample answer)."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Kamus: arti, cara pakai, dan contoh, siap disimpan (jawaban contoh)."
+        }
+      ]
+    },
+    {
       "src": "/images/projects/belajar-inggris/saran.png",
       "alt": "Five suggested new words with checkboxes",
       "caption": [
@@ -199,18 +233,66 @@
       ]
     },
     {
-      "src": "/images/projects/belajar-inggris/roadmap.png",
-      "alt": "Grammar roadmap with six topics and best scores",
+      "src": "/images/projects/belajar-inggris/kalimat.png",
+      "alt": "Correction of a sentence built from two chosen words",
       "caption": [
         {
           "_key": "en",
           "_type": "internationalizedArrayTextValue",
-          "value": "Grammar roadmap: six topics with the best score for each (sample data)."
+          "value": "Sentence building: the chosen words are checked together with the sentence (sample answer)."
         },
         {
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
-          "value": "Roadmap grammar: enam topik dengan nilai terbaik masing-masing (data contoh)."
+          "value": "Buat kalimat: kata pilihan dicek bersama kalimatnya (jawaban contoh)."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/belajar-inggris/tanya.png",
+      "alt": "Chat about a correction",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Follow-up questions about a correction (sample answer)."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Tanya lebih lanjut soal hasil koreksi (jawaban contoh)."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/belajar-inggris/roadmap.png",
+      "alt": "Grammar roadmap with stages and best scores",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Grammar roadmap: stages, best scores, and where to continue (sample data)."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Roadmap grammar: tahapan, nilai terbaik, dan topik untuk dilanjutkan (data contoh)."
+        }
+      ]
+    },
+    {
+      "src": "/images/projects/belajar-inggris/materi.png",
+      "alt": "Examples tab of a grammar topic",
+      "caption": [
+        {
+          "_key": "en",
+          "_type": "internationalizedArrayTextValue",
+          "value": "A grammar topic: explanation, examples with reasons, and drill tabs."
+        },
+        {
+          "_key": "id",
+          "_type": "internationalizedArrayTextValue",
+          "value": "Satu topik grammar: tab penjelasan, contoh beserta alasannya, dan latihan."
         }
       ]
     },
@@ -237,12 +319,12 @@
         {
           "_key": "en",
           "_type": "internationalizedArrayTextValue",
-          "value": "Short story: tap a word or show a sentence's meaning (sample story)."
+          "value": "Short story: tap a word, show a sentence's meaning, or switch to full narration (sample story)."
         },
         {
           "_key": "id",
           "_type": "internationalizedArrayTextValue",
-          "value": "Cerita pendek: ketuk kata atau tampilkan arti kalimat (cerita contoh)."
+          "value": "Cerita pendek: ketuk kata, tampilkan arti kalimat, atau ganti ke narasi penuh (cerita contoh)."
         }
       ]
     },
@@ -283,12 +365,12 @@
     {
       "_key": "en",
       "_type": "internationalizedArrayTextValue",
-      "value": "A private English study page: study calendar, vocabulary and idiom lists, spaced-repetition flashcards, grammar roadmap, sentence correction by Claude, and light practice with songs, stories, and word puzzles. Built with AI assistance."
+      "value": "A private English study page: study calendar, vocabulary and idiom lists, a dictionary, spaced-repetition flashcards, sentence building, a grammar roadmap, sentence correction by Claude, and light practice with songs, stories, and word puzzles. Built with AI assistance."
     },
     {
       "_key": "id",
       "_type": "internationalizedArrayTextValue",
-      "value": "Halaman belajar bahasa Inggris pribadi: kalender belajar, daftar kosakata dan idiom, kartu hafalan berjarak, roadmap grammar, koreksi kalimat oleh Claude, dan latihan santai lewat lagu, cerita, dan teka-teki. Dibangun dengan bantuan AI."
+      "value": "Halaman belajar bahasa Inggris pribadi: kalender belajar, daftar kosakata dan idiom, kamus, kartu hafalan berjarak, latihan buat kalimat, roadmap grammar, koreksi kalimat oleh Claude, dan latihan santai lewat lagu, cerita, dan teka-teki. Dibangun dengan bantuan AI."
     }
   ],
   "sourceCode": null,
@@ -300,7 +382,8 @@
     "JavaScript",
     "Claude Artifacts",
     "Web Speech API",
-    "IndexedDB"
+    "IndexedDB",
+    "Supabase"
   ],
   "title": "Belajar Inggris",
   "why": [
